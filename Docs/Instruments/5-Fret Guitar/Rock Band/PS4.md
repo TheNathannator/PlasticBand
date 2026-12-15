@@ -71,6 +71,7 @@ Whammy: Byte offset 44
 Tilt: Byte offset 45
 
 - Nominally, `0x00` when parallel, `0xFF` when straight up.
+- On CRKD guitars (wired), tilt is digital (`0x00` or `0xFF`) and simultaneously asserts D-pad Left (`0x06`) in byte 5 while active.
 
 Pickup switch: Byte offset 43
 
@@ -99,7 +100,10 @@ P1 button: R3 by default
 
 The CRKD guitars use the same format as the Riffmaster, with some slight changes.
 
-P1 button: Touchpad press by default
+- P1 button: Touchpad press by default (byte offset 7, bit 1)
+- D-pad neutral: `15` (`0x0F`) instead of `8`
+- Tilt: Digital (`0x00` or `0xFF`) at byte offset 45, and simultaneously asserts D-pad Left (`0x06`) in byte offset 5 while active
+- Wired idle report: Byte offset 30 reports `0x1B`; byte offsets 35-39 contain a DualShock 4 touchpad finger-0 stub (`80 9F 33 21 80` at idle).
 
 ### As A Struct
 
@@ -108,7 +112,7 @@ struct PS4RockBandGuitarState
 {
     uint8_t reportId = 0x01;
 
-#ifdef RIFFMASTER
+#if defined(RIFFMASTER) || defined(CRKD)
     uint8_t joystickX;
     uint8_t joystickY;
     uint8_t unused1[2];
@@ -118,7 +122,7 @@ struct PS4RockBandGuitarState
 
     //     0
     //   7   1
-    // 6   8   2
+    // 6   8   2  (neutral is 15 on CRKD)
     //   5   3
     //     4
     uint8_t dpad_strum : 4;
@@ -135,18 +139,19 @@ struct PS4RockBandGuitarState
 #ifdef RIFFMASTER
     bool p1 : 1;
 #else
-    bool : 1;
+    uint8_t : 1;
 #endif
 
     bool ps : 1;
-    uint8_t : 7;
+    bool touchpad : 1; // CRKD P1 default
+    uint8_t : 6;
 
     uint8_t unused2[22];
 
     uint8_t powerLevel : 4;
     uint8_t : 4;
 
-    uint8_t unused4[12];
+    uint8_t unused3[12];
 
     uint8_t pickup;
     uint8_t whammy;
@@ -157,18 +162,18 @@ struct PS4RockBandGuitarState
     bool yellow : 1;
     bool blue : 1;
     bool orange : 1;
-    bool : 3;
+    uint8_t : 3;
 
     bool soloGreen : 1;
     bool soloRed : 1;
     bool soloYellow : 1;
     bool soloBlue : 1;
     bool soloOrange : 1;
-    bool : 3;
+    uint8_t : 3;
 
     uint8_t unused4[16];
 
-#ifdef RIFFMASTER
+#if defined(RIFFMASTER) || defined(CRKD)
     bool joystickClick() { return soloFlag && !(soloGreen | soloRed | soloYellow | soloBlue | soloOrange); }
 #endif
 } __attribute__((packed));
