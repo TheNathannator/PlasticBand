@@ -1,0 +1,87 @@
+Report descriptor (dumped via IOKit on macOS):
+ 05 01 09 05 A1 01 85 01 09 30 09 31 09 32 09 35 09 33 09 34 15 00 26 FF 00 75 08 95 06 81 02 06
+ 00 FF 09 20 95 01 81 02 05 01 09 39 15 00 25 07 35 00 46 3B 01 65 14 75 04 95 01 81 42 65 00 05
+ 09 19 01 29 0E 15 00 25 01 75 01 95 0E 81 02 06 00 FF 09 21 95 0E 81 02 06 00 FF 09 22 15 00 26
+ FF 00 75 08 95 34 81 02 85 02 09 23 95 2F 91 02 85 03 0A 21 28 95 2F B1 02 C0 06 F0 FF 09 40 A1
+ 01 85 F0 09 47 95 3F B1 02 85 F1 09 48 95 3F B1 02 85 F2 09 49 95 0F B1 02 C0
+
+PS5 feature report (report ID 0x03):
+ 03 21 28 03 51 01 2C 56 00 00 00 00 00 00 00 00 00 00 0D 0D 04 00 00 00 06 00 00 00 00 00 00 00
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+
+Decoded report descriptor:
+05 01      (GLOBAL) USAGE_PAGE         0x0001 (Generic Desktop Page)
+09 05      (LOCAL)  USAGE              0x05 (Game Pad)
+A1 01      (MAIN)   COLLECTION         0x01 (Application)
+85 01        (GLOBAL) REPORT_ID          0x01 (1)
+09 30        (LOCAL)  USAGE              0x30 (X)
+09 31        (LOCAL)  USAGE              0x31 (Y)
+09 32        (LOCAL)  USAGE              0x32 (Z)
+09 35        (LOCAL)  USAGE              0x35 (Rz)
+09 33        (LOCAL)  USAGE              0x33 (Rx)
+09 34        (LOCAL)  USAGE              0x34 (Ry)
+15 00        (GLOBAL) LOGICAL_MINIMUM    0
+26 FF 00     (GLOBAL) LOGICAL_MAXIMUM    255
+75 08        (GLOBAL) REPORT_SIZE        8
+95 06        (GLOBAL) REPORT_COUNT       6
+81 02        (MAIN)   INPUT              0x02 (6 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+06 00 FF     (GLOBAL) USAGE_PAGE         0xFF00 (Vendor-defined)
+09 20        (LOCAL)  USAGE              0x20
+95 01        (GLOBAL) REPORT_COUNT       1
+81 02        (MAIN)   INPUT              0x02 (1 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+05 01        (GLOBAL) USAGE_PAGE         0x0001 (Generic Desktop Page)
+09 39        (LOCAL)  USAGE              0x39 (Hat switch)
+15 00        (GLOBAL) LOGICAL_MINIMUM    0
+25 07        (GLOBAL) LOGICAL_MAXIMUM    7
+35 00        (GLOBAL) PHYSICAL_MINIMUM   0
+46 3B 01     (GLOBAL) PHYSICAL_MAXIMUM   315
+65 14        (GLOBAL) UNIT               0x14 (Degrees)
+75 04        (GLOBAL) REPORT_SIZE        4
+95 01        (GLOBAL) REPORT_COUNT       1
+81 42        (MAIN)   INPUT              0x42 (1 x 4 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NullState)
+65 00        (GLOBAL) UNIT               0x00 (None)
+05 09        (GLOBAL) USAGE_PAGE         0x0009 (Button Page)
+19 01        (LOCAL)  USAGE_MINIMUM      0x01 (Button 1)
+29 0E        (LOCAL)  USAGE_MAXIMUM      0x0E (Button 14)
+15 00        (GLOBAL) LOGICAL_MINIMUM    0
+25 01        (GLOBAL) LOGICAL_MAXIMUM    1
+75 01        (GLOBAL) REPORT_SIZE        1
+95 0E        (GLOBAL) REPORT_COUNT       14
+81 02        (MAIN)   INPUT              0x02 (14 x 1 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+06 00 FF     (GLOBAL) USAGE_PAGE         0xFF00 (Vendor-defined)
+09 21        (LOCAL)  USAGE              0x21
+95 0E        (GLOBAL) REPORT_COUNT       14
+81 02        (MAIN)   INPUT              0x02 (14 x 1 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+06 00 FF     (GLOBAL) USAGE_PAGE         0xFF00 (Vendor-defined)
+09 22        (LOCAL)  USAGE              0x22
+15 00        (GLOBAL) LOGICAL_MINIMUM    0
+26 FF 00     (GLOBAL) LOGICAL_MAXIMUM    255
+75 08        (GLOBAL) REPORT_SIZE        8
+95 34        (GLOBAL) REPORT_COUNT       52
+81 02        (MAIN)   INPUT              0x02 (52 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+85 02        (GLOBAL) REPORT_ID          0x02 (2)
+09 23        (LOCAL)  USAGE              0x23
+95 2F        (GLOBAL) REPORT_COUNT       47
+91 02        (MAIN)   OUTPUT             0x02 (47 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+85 03        (GLOBAL) REPORT_ID          0x03 (3)
+0A 21 28     (LOCAL)  USAGE              0x2821
+95 2F        (GLOBAL) REPORT_COUNT       47
+B1 02        (MAIN)   FEATURE            0x02 (47 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+C0         (MAIN)   END_COLLECTION
+06 F0 FF   (GLOBAL) USAGE_PAGE         0xFFF0 (Vendor-defined)
+09 40      (LOCAL)  USAGE              0x40
+A1 01      (MAIN)   COLLECTION         0x01 (Application)
+85 F0        (GLOBAL) REPORT_ID          0xF0 (240)
+09 47        (LOCAL)  USAGE              0x47
+95 3F        (GLOBAL) REPORT_COUNT       63
+B1 02        (MAIN)   FEATURE            0x02 (63 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+85 F1        (GLOBAL) REPORT_ID          0xF1 (241)
+09 48        (LOCAL)  USAGE              0x48
+95 3F        (GLOBAL) REPORT_COUNT       63
+B1 02        (MAIN)   FEATURE            0x02 (63 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+85 F2        (GLOBAL) REPORT_ID          0xF2 (242)
+09 49        (LOCAL)  USAGE              0x49
+95 0F        (GLOBAL) REPORT_COUNT       15
+B1 02        (MAIN)   FEATURE            0x02 (15 x 8 bits: Data, Variable, Absolute, NoWrap, Linear, PrefState, NoNull)
+C0         (MAIN)   END_COLLECTION
