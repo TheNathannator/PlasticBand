@@ -8,11 +8,11 @@
   - Gibson SG, PS5 mode dongle (CRKD): `3651:5600`
 - Revision:
   - Riffmaster: `0x0101`
-  - Gibson SG, PS5 mode wired (CRKD):
+  - Gibson SG, PS5 mode wired (CRKD): `0x0100`
   - Gibson SG, PS5 mode dongle (CRKD):
 - Device name:
   - Riffmaster: `PDP RiffMaster Guitar for PS5`
-  - Gibson SG, PS5 mode wired (CRKD):
+  - Gibson SG, PS5 mode wired (CRKD): `CRKD Guitar for PS5`
   - Gibson SG, PS5 mode dongle (CRKD):
 
 ## Input Info
