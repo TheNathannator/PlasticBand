@@ -25,6 +25,12 @@ Wii:
   - RB3:
 - Device name: `Harmonix Guitar Controller for Nintendo Wii`
 
+CRKD legacy mode (wired):
+
+- Vendor/product ID: `12BA:0200`
+- Revision: `0x0100`
+- Device name: `CRKD Guitar Solo LM`
+
 ## Input Info
 
 This device sends a report modelled after the one [documented here](../../../Base%20Reports/PS3.md). Refer to that document for the base layout.
