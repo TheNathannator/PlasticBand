@@ -1,4 +1,4 @@
-# Communicating with Xbox One Controllers
+# Xbox One Controller Protocol
 
 Communicating with standard Xbox One controllers is generally not something most software need to worry about, but in the context of instrument peripherals, there are special needs which can't be satisfied by most gamepad handlers. Handling instruments properly requires access to the raw input data, and this will generally need specific code to be achieved.
 
