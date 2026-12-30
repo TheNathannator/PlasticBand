@@ -2,7 +2,7 @@
 
 This is a template and guide for creating Xbox 360 controller data documents. Text that is not part of describing the device should be removed, as it is for guidance purposes only.
 
-See the [MS-XUSBI open specification](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-xusbi/c79474e7-3968-43d1-8d2f-175d47bef43e) for documentation on the underlying protocol. Additionally, see the [Tools](../../Tools) folder for tools and resources to assist with research.
+See the [MS-XUSBI open specification](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-xusbi/c79474e7-3968-43d1-8d2f-175d47bef43e) for documentation on the underlying protocol. Additionally, see the [`tools`](../../../tools) folder for tools and resources to assist with research.
 
 ## Controller Info
 
@@ -25,7 +25,7 @@ Detail input information here.
 
 Some input data is not present in the normal XInput report and instead requires lower-level access to the raw report that the device sends. Xbox 360 controllers all send 6 bytes at the end of their report which normally go unused, but some less conventional controllers such as some of the instruments make use of this data.
 
-Accessing this data usually requires raw USB access or interfacing directly with a driver, see the [Other Options](../Controller%20Communication%20Basics/Xbox%20360.md#other-options) section of the Xbox 360 communication doc for more info.
+Accessing this data usually requires raw USB access or interfacing directly with a driver, see the [Other Options](../../protocols/xbox-360.md#other-options) section of the Xbox 360 communication doc for more info.
 
 ## Vibration Info
 

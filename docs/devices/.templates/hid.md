@@ -16,7 +16,7 @@ See the [USB Implementers Forum documentation on HID](https://www.usb.org/hid) f
   - One way vendor and product IDs may be retrieved is through Device Manager on Windows. HID APIs should also be capable of reporting this information, and they are also typically included in device instance paths.
 - Revision: `<Hex binary-coded decimal revision>`
 - Device name: `<Name reported by the device>`
-- Device descriptor (if available): (link to a descriptor dump in the [Descriptor Dumps](../Descriptor%20Dumps/) folder)
+- Device descriptor (if available): (link to a descriptor dump in the [Descriptor Dumps](../../.other-resources/Descriptor%20Dumps/) folder)
 
 If there are other IDs or properties that are necessary for a device, those should be listed here as well.
 
