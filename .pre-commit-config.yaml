@@ -1,10 +1,11 @@
 repos:
   - repo: https://github.com/EmbarkStudios/cargo-deny
-    rev: 0.16.1
+    rev: 0.22.3
     hooks:
       - id: cargo-deny
+        files: "tools/"
         args:
           - "--all-features"
           - "--manifest-path"
-          - "Tools/Cargo.toml"
+          - "tools/Cargo.toml"
           - "check"
