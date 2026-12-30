@@ -1,5 +1,6 @@
 # General-purpose ignore directory
-_Ignored/
+[Ii]gnored/
+_[Ii]gnored/
 
 # Configuration/cache directories
 .vs/
