@@ -16,3 +16,6 @@ target/
 
 # mkdocs
 site/
+
+# Krita backups
+*.kra~
