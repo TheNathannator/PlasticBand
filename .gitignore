@@ -9,3 +9,9 @@ _Ignored/
 
 # Rust build directory
 target/
+
+# Python venv
+.venv/
+
+# mkdocs
+site/
