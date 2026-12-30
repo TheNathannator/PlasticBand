@@ -8,6 +8,6 @@ This may evolve into an actual library, it's something I've wanted to do for qui
 
 ## Licenses
 
-The documentation found in the [`docs`](docs/) folder is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/). See [`docs/LICENSE`](docs/LICENSE) file for details.
+Except for the [`tools`](tools/) folder, this project is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). ([LICENSE](LICENSE))
 
-The tools found in the [`tools`](tools/) folder are licensed under the GNU General Public License, version 3 or later. See [`tools/LICENSE`](tools/LICENSE) file for details.
+The [`tools`](tools/) folder is licensed under the GNU General Public License, version 3 or later. ([LICENSE](tools/LICENSE))

@@ -8,6 +8,10 @@ This folder contains various tools to assist in research and development.
 
 ## License
 
+These tools are licensed under the GNU General Public License, version 3 or later. ([LICENSE](LICENSE))
+
+---
+
 Copyright (C) 2024 Nathan Hurst
 
 These programs are free software: you can redistribute them and/or modify
