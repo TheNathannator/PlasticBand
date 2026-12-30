@@ -1,1 +1,9 @@
 site_name: PlasticBand
+site_description: Documentation for interfacing with the instrument peripherals
+site_author: TheNathannator and sanjay900
+
+repo_url: https://github.com/TheNathannator/PlasticBand
+edit_uri: ''
+
+docs_dir: docs
+site_dir: site
