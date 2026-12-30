@@ -8,6 +8,10 @@ edit_uri: ''
 docs_dir: docs
 site_dir: site
 
+plugins:
+  - search
+  - awesome-nav
+
 theme:
   name: mkdocs
   color_mode: dark
