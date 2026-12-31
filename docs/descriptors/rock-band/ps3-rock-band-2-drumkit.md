@@ -1,4 +1,4 @@
-# PS3 Device Descriptors Template
+# PS3 Rock Band 2 Drumkit Descriptors
 
 ## USB Descriptors
 

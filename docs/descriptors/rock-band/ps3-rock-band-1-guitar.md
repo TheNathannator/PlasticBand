@@ -1,4 +1,4 @@
-# PS3 Device Descriptors Template
+# PS3 Rock Band 1 Guitar Descriptors
 
 ## USB Descriptors
 

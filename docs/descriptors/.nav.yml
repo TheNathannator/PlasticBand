@@ -1,0 +1,7 @@
+nav:
+  - guitar-hero
+  - rock-band
+  - dj-hero
+  - guitar-hero-live
+  - "*"
+  - other
