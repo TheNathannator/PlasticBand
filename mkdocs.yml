@@ -18,6 +18,8 @@ edit_uri: ''
 docs_dir: docs
 site_dir: site
 
+use_directory_urls: false
+
 markdown_extensions: 
  - md_in_html
 
