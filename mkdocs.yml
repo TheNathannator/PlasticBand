@@ -1,6 +1,16 @@
 site_name: PlasticBand
 site_description: Documentation for interfacing with the instrument peripherals
 site_author: TheNathannator and sanjay900
+copyright: |
+  Copyright &copy; 2022-2026
+  <a target="_blank" href="https://github.com/TheNathannator">Nathan Hurst</a>,
+  <a target="_blank" href="https://github.com/sanjay900">Sanjay Govind</a>,
+  and <a target="_blank" href="https://github.com/TheNathannator/PlasticBand/graphs/contributors?all=1">other contributors</a>.
+  <br/>
+  Licensed under <a target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="Creative Commons logo (CC)" style="width:1em;height:1em;">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="Attribution mark (BY)" style="width:1em;height:1em;">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="ShareAlike mark (SA)" style="width:1em;height:1em;">
 
 repo_url: https://github.com/TheNathannator/PlasticBand
 edit_uri: ''
