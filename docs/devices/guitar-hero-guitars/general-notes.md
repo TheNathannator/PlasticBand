@@ -24,7 +24,7 @@ On the World Tour guitars, only individual segments and adjacent two-segment com
 
 The ranges listed here are generous and not exact to measurements, to ensure each permutation can be read reliably.
 
-<details>
+<details markdown="1">
 <summary>Values organized by frets:</summary>
 
 | Fret    | Xbox 360            | PS3             | Wii
@@ -44,7 +44,7 @@ The ranges listed here are generous and not exact to measurements, to ensure eac
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>Xbox 360 values: (TODO)</summary>
 
 | Value               | Fret
@@ -52,7 +52,7 @@ The ranges listed here are generous and not exact to measurements, to ensure eac
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>PS3 values:</summary>
 
 | Value           | Fret
@@ -70,7 +70,7 @@ The ranges listed here are generous and not exact to measurements, to ensure eac
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>Wii values: (TODO)</summary>
 
 | Value           | Fret
@@ -86,7 +86,7 @@ Wii GH5 guitars do *not* use this format; their sliders function identically to 
 
 This is also the format used by all Santroller guitars, as it has full fret permutations, and all GH games (including World Tour) support both slider formats.
 
-<details>
+<details markdown="1">
 <summary>PS3 <-> 360 conversions:</summary>
 
 - 360 -> PS3: `(value ^ 0x80) & 0xFF`
@@ -94,7 +94,7 @@ This is also the format used by all Santroller guitars, as it has full fret perm
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>Values organized by frets:</summary>
 
 | Frets   | 360      | PS3
@@ -139,7 +139,7 @@ This is also the format used by all Santroller guitars, as it has full fret perm
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>Xbox 360 values:</summary>
 
 | Value  | Fret
@@ -187,7 +187,7 @@ This is also the format used by all Santroller guitars, as it has full fret perm
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>PS3 values:</summary>
 
 | Value  | Fret
@@ -237,7 +237,7 @@ This is also the format used by all Santroller guitars, as it has full fret perm
 
 #### Other Notes
 
-<details>
+<details markdown="1">
 <summary>Some observations which give insight into how the values are calculated on the guitar's side:</summary>
 
 - Each value seems to correspond with which frets are the top ones being held, with certain fret combos being used as a base value for other combos:
@@ -270,7 +270,7 @@ This is also the format used by all Santroller guitars, as it has full fret perm
 
 ### WT and GH5 Side-By-Side
 
-<details>
+<details markdown="1">
 <summary>PS3</summary>
 
 | Fret    | World Tour      | GH5

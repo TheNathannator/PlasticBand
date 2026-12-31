@@ -8,6 +8,9 @@ edit_uri: ''
 docs_dir: docs
 site_dir: site
 
+markdown_extensions: 
+ - md_in_html
+
 plugins:
   - search
   - awesome-nav
