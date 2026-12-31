@@ -1,0 +1,4 @@
+.col-md-9 img {
+    /* The default margin around images looks misaligned, just remove it entirely */
+    margin: 0 auto;
+}
