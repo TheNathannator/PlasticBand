@@ -1,4 +1,4 @@
-# Xbox 360 Disney Infinity Portal
+# Disney Infinity Portal (Xbox 360)
 
 ## USB Descriptors
 

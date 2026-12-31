@@ -1,4 +1,4 @@
-# PS3 Guitar Hero Live Guitar Descriptors
+# Guitar Hero 5 / Band Hero Drumkit (PS3)
 
 ## USB Descriptors
 
@@ -8,7 +8,7 @@
 Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
 
 ```plain
-Information for device Guitar Hero  (VID=0x12BA PID=0x074B):
+Information for device Guitar Hero5 for PlayStation (R) 3 (VID=0x12BA PID=0x0120):
 
 ------------------------------
 Connection Information:
@@ -30,13 +30,13 @@ Device Descriptor:
 0x00	bDeviceClass
 0x00	bDeviceSubClass
 0x00	bDeviceProtocol
-0x20	bMaxPacketSize0   (32 bytes)
+0x40	bMaxPacketSize0   (64 bytes)
 0x12BA	idVendor
-0x074B	idProduct
-0x0113	bcdDevice
-0x01	iManufacturer   "Activision"
-0x02	iProduct        "Guitar Hero "
-0x03	iSerialNumber   "0089D9731C"
+0x0120	idProduct
+0x0005	bcdDevice
+0x01	iManufacturer   "RedOctane MIDI Drum"
+0x02	iProduct        "Guitar Hero5 for PlayStation (R) 3"
+0x00	iSerialNumber
 0x01	bNumConfigurations
 
 
@@ -50,7 +50,7 @@ Configuration Descriptor:
 0x01	bConfigurationValue
 0x00	iConfiguration
 0x80	bmAttributes   (Bus-powered Device)
-0x32	bMaxPower      (100 mA)
+0x19	bMaxPower      (50 mA)
 
 Interface Descriptor:
 ------------------------------
@@ -60,7 +60,7 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x02	bNumEndPoints
 0x03	bInterfaceClass      (Human Interface Device Class)
-0x01	bInterfaceSubClass
+0x00	bInterfaceSubClass
 0x00	bInterfaceProtocol
 0x00	iInterface
 
@@ -68,7 +68,7 @@ HID Descriptor:
 ------------------------------
 0x09	bLength
 0x21	bDescriptorType
-0x0111	bcdHID
+0x0110	bcdHID
 0x00	bCountryCode
 0x01	bNumDescriptors
 0x22	bDescriptorType   (Report descriptor)
@@ -80,8 +80,8 @@ Endpoint Descriptor:
 0x05	bDescriptorType
 0x81	bEndpointAddress  (IN endpoint 1)
 0x03	bmAttributes      (Transfer: Interrupt / Synch: None / Usage: Data)
-0x0020	wMaxPacketSize    (1 x 32 bytes)
-0x08	bInterval         (8 frames)
+0x0040	wMaxPacketSize    (1 x 64 bytes)
+0x0A	bInterval         (10 frames)
 
 Endpoint Descriptor:
 ------------------------------
@@ -89,8 +89,8 @@ Endpoint Descriptor:
 0x05	bDescriptorType
 0x02	bEndpointAddress  (OUT endpoint 2)
 0x03	bmAttributes      (Transfer: Interrupt / Synch: None / Usage: Data)
-0x0020	wMaxPacketSize    (1 x 32 bytes)
-0x08	bInterval         (8 frames)
+0x0040	wMaxPacketSize    (1 x 64 bytes)
+0x0A	bInterval         (10 frames)
 
 Microsoft OS Descriptor is not available. Error code: 0x0000001F
 
@@ -100,16 +100,15 @@ String Descriptor Table
 --------------------------------
 Index  LANGID  String
 0x00   0x0000  0x0409
-0x01   0x0409  "Activision"
-0x02   0x0409  "Guitar Hero "
-0x03   0x0409  "0089D9731C"
+0x01   0x0409  "RedOctane MIDI Drum"
+0x02   0x0409  "Guitar Hero5 for PlayStation (R) 3"
 
 ------------------------------
 
 Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
-Guitar Hero  (VID=0x12BA PID=0x074B) Port: 6
+Guitar Hero5 for PlayStation (R) 3 (VID=0x12BA PID=0x0120) Port: 6
 
 Running on: Windows 10 or greater (Build Version 26200)
 
@@ -296,7 +295,7 @@ typedef struct
 <summary>Raw bytes</summary>
 
 ```plain
-21 26 01 06 00 00 00 00
+21 26 01 07 00 00 00 00
 ```
 
 </details>
@@ -304,10 +303,8 @@ typedef struct
 <details markdown="1">
 <summary>Decoded</summary>
 
-(Refer to the [PS3 feature report definition](../../protocols/ps3.md#feature-report) for decoding.)
-
 - Feature usage: `0x2621`
 - Protocol version: `0x01`
-- Supported features: motion, LEDs (`0x06`)
+- Supported features: pressure, motion, LEDs (`0x07`)
 
 </details>

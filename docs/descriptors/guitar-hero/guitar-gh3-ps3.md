@@ -1,4 +1,4 @@
-# PS3 Guitar Hero Warriors of Rock Guitar Descriptors
+# Guitar Hero 3 Les Paul Guitar (PS3)
 
 ## USB Descriptors
 
@@ -8,7 +8,7 @@
 Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
 
 ```plain
-Information for device GuitarHero for Playstation (R) 3 (VID=0x12BA PID=0x0100):
+Information for device Guitar Hero3 for PlayStation (R) 3 (VID=0x12BA PID=0x0100):
 
 ------------------------------
 Connection Information:
@@ -30,13 +30,13 @@ Device Descriptor:
 0x00	bDeviceClass
 0x00	bDeviceSubClass
 0x00	bDeviceProtocol
-0x20	bMaxPacketSize0   (32 bytes)
+0x40	bMaxPacketSize0   (64 bytes)
 0x12BA	idVendor
 0x0100	idProduct
 0x0108	bcdDevice
-0x01	iManufacturer   "GuitarHero for Playstation (R) 3"
-0x02	iProduct        "GuitarHero for Playstation (R) 3"
-0x03	iSerialNumber
+0x01	iManufacturer   "Licensed by Sony Computer Entertainment"
+0x02	iProduct        "Guitar Hero3 for PlayStation (R) 3"
+0x00	iSerialNumber
 0x01	bNumConfigurations
 
 
@@ -50,7 +50,7 @@ Configuration Descriptor:
 0x01	bConfigurationValue
 0x00	iConfiguration
 0x80	bmAttributes   (Bus-powered Device)
-0x32	bMaxPower      (100 mA)
+0xFA	bMaxPower      (500 mA)
 
 Interface Descriptor:
 ------------------------------
@@ -100,16 +100,15 @@ String Descriptor Table
 --------------------------------
 Index  LANGID  String
 0x00   0x0000  0x0409
-0x01   0x0409  "GuitarHero for Playstation (R) 3"
-0x02   0x0409  "GuitarHero for Playstation (R) 3"
-0x03   0x0409  Request failed with 0x0000001F
+0x01   0x0409  "Licensed by Sony Computer Entertainment"
+0x02   0x0409  "Guitar Hero3 for PlayStation (R) 3"
 
 ------------------------------
 
 Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
-GuitarHero for Playstation (R) 3 (VID=0x12BA PID=0x0100) Port: 6
+Guitar Hero3 for PlayStation (R) 3 (VID=0x12BA PID=0x0100) Port: 6
 
 Running on: Windows 10 or greater (Build Version 26200)
 

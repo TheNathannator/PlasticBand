@@ -1,4 +1,4 @@
-# PS4 PDP Riffmaster Guitar Descriptors
+# PDP Riffmaster Guitar (PS5)
 
 ## USB Descriptors
 
@@ -8,7 +8,7 @@
 Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
 
 ```plain
-Information for device PDP RiffMaster Guitar for PS4 (VID=0x0E6F PID=0x024A):
+Information for device PDP RiffMaster Guitar for PS5 (VID=0x0E6F PID=0x0249):
 
 ------------------------------
 Connection Information:
@@ -16,9 +16,9 @@ Connection Information:
 Device current bus speed: FullSpeed
 Device supports USB 1.1 specification
 Device supports USB 2.0 specification
-Device address: 0x0023
-Current configuration value: 0x00
-Number of open pipes: 0
+Device address: 0x0027
+Current configuration value: 0x01
+Number of open pipes: 2
 
 
 ------------------------------
@@ -32,10 +32,10 @@ Device Descriptor:
 0x00	bDeviceProtocol
 0x40	bMaxPacketSize0   (64 bytes)
 0x0E6F	idVendor
-0x024A	idProduct
+0x0249	idProduct
 0x0101	bcdDevice
 0x01	iManufacturer   "Performance Designed Products"
-0x02	iProduct        "PDP RiffMaster Guitar for PS4"
+0x02	iProduct        "PDP RiffMaster Guitar for PS5"
 0x03	iSerialNumber   (omitted)
 0x01	bNumConfigurations
 
@@ -303,7 +303,7 @@ HID Descriptor:
 0x00	bCountryCode
 0x01	bNumDescriptors
 0x22	bDescriptorType   (Report descriptor)
-0x00AB	bDescriptorLength
+0x00A5	bDescriptorLength
 
 Endpoint Descriptor:
 ------------------------------
@@ -312,7 +312,7 @@ Endpoint Descriptor:
 0x81	bEndpointAddress  (IN endpoint 1)
 0x03	bmAttributes      (Transfer: Interrupt / Synch: None / Usage: Data)
 0x0040	wMaxPacketSize    (1 x 64 bytes)
-0x05	bInterval         (5 frames)
+0x06	bInterval         (6 frames)
 
 Endpoint Descriptor:
 ------------------------------
@@ -321,7 +321,7 @@ Endpoint Descriptor:
 0x02	bEndpointAddress  (OUT endpoint 2)
 0x03	bmAttributes      (Transfer: Interrupt / Synch: None / Usage: Data)
 0x0040	wMaxPacketSize    (1 x 64 bytes)
-0x05	bInterval         (5 frames)
+0x06	bInterval         (6 frames)
 
 Microsoft OS Descriptor is not available. Error code: 0x0000001F
 
@@ -332,7 +332,7 @@ String Descriptor Table
 Index  LANGID  String
 0x00   0x0000  0x0409
 0x01   0x0409  "Performance Designed Products"
-0x02   0x0409  "PDP RiffMaster Guitar for PS4"
+0x02   0x0409  "PDP RiffMaster Guitar for PS5"
 0x03   0x0409  (omitted)
 
 ------------------------------
@@ -340,7 +340,7 @@ Index  LANGID  String
 Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
-PDP RiffMaster Guitar for PS4 (VID=0x0E6F PID=0x024A) Port: 10
+PDP RiffMaster Guitar for PS5 (VID=0x0E6F PID=0x0249) Port: 10
 
 Running on: Windows 10 or greater (Build Version 19045)
 
@@ -357,12 +357,12 @@ Brought to you by TDD v2.17.0, Feb 23 2021, 14:04:02
 Reconstructed with hidapi on Windows.
 
 ```plain
-05 01 09 05 A1 01 85 01 09 30 09 31 09 32 09 35 15 00 26 FF 00 75 08 95 04 81 02 09 39 15 00 25
-07 35 00 46 3B 01 65 14 75 04 95 01 81 42 05 09 19 01 29 0E 15 00 25 01 75 01 95 0E 45 00 65 00
-81 02 06 00 FF 09 20 15 00 25 01 35 00 46 3B 01 75 06 95 01 81 02 05 01 09 33 09 34 15 00 26 FF
-00 75 08 95 02 81 02 06 00 FF 09 21 15 00 26 FF 00 75 08 95 36 81 02 85 05 09 22 15 00 26 FF 00
-75 08 95 1F 91 02 85 03 0A 21 27 15 00 26 FF 00 75 08 95 2F B1 02 85 E0 06 80 FF 09 57 15 00 26
-FF 00 75 08 95 02 B1 02 C0
+05 01 09 05 A1 01 85 01 09 30 09 31 09 32 09 35 09 33 09 34 15 00 26 FF 00 75 08 95 06 81 02 06
+00 FF 09 20 15 00 26 FF 00 75 08 95 01 81 02 05 01 09 39 15 00 25 07 35 00 46 3B 01 65 14 75 04
+95 01 81 42 05 09 19 01 29 0E 15 00 25 01 75 01 95 0E 45 00 65 00 81 02 06 00 FF 09 21 15 00 25
+01 75 01 95 0E 81 02 09 22 15 00 26 FF 00 35 00 46 3B 01 75 08 95 34 81 02 85 02 09 23 15 00 26
+FF 00 75 08 95 2F 91 02 85 03 0A 21 28 15 00 26 FF 00 75 08 95 2F B1 02 85 E0 06 80 FF 09 57 15
+00 26 FF 00 75 08 95 02 B1 02 C0
 ```
 
 </details>
@@ -386,11 +386,21 @@ A1 01        (MAIN)   COLLECTION         0x01 Application (Usage=0x00010005: Pag
 09 31          (LOCAL)  USAGE              0x00010031 Y (Dynamic Value)
 09 32          (LOCAL)  USAGE              0x00010032 Z (Dynamic Value)
 09 35          (LOCAL)  USAGE              0x00010035 Rz (Dynamic Value)
+09 33          (LOCAL)  USAGE              0x00010033 Rx (Dynamic Value)
+09 34          (LOCAL)  USAGE              0x00010034 Ry (Dynamic Value)
 15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0)  <-- Info: Consider replacing 15 00 with 14
 26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255)
 75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field
-95 04          (GLOBAL) REPORT_COUNT       0x04 (4) Number of fields
-81 02          (MAIN)   INPUT              0x00000002 (4 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
+95 06          (GLOBAL) REPORT_COUNT       0x06 (6) Number of fields
+81 02          (MAIN)   INPUT              0x00000002 (6 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
+06 00FF        (GLOBAL) USAGE_PAGE         0xFF00 Vendor-defined
+09 20          (LOCAL)  USAGE              0xFF000020 <-- Warning: Undocumented usage (document it by inserting 0020 into file FF00.conf)
+15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
+26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255) <-- Redundant: LOGICAL_MAXIMUM is already 255
+75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field <-- Redundant: REPORT_SIZE is already 8
+95 01          (GLOBAL) REPORT_COUNT       0x01 (1) Number of fields
+81 02          (MAIN)   INPUT              0x00000002 (1 field x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
+05 01          (GLOBAL) USAGE_PAGE         0x0001 Generic Desktop Page
 09 39          (LOCAL)  USAGE              0x00010039 Hat switch (Dynamic Value)
 15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
 25 07          (GLOBAL) LOGICAL_MAXIMUM    0x07 (7)
@@ -398,7 +408,7 @@ A1 01        (MAIN)   COLLECTION         0x01 Application (Usage=0x00010005: Pag
 46 3B01        (GLOBAL) PHYSICAL_MAXIMUM   0x013B (315)
 65 14          (GLOBAL) UNIT               0x14 Rotation in degrees [1° units] (4=System=English Rotation, 1=Rotation=Degrees)
 75 04          (GLOBAL) REPORT_SIZE        0x04 (4) Number of bits per field
-95 01          (GLOBAL) REPORT_COUNT       0x01 (1) Number of fields
+95 01          (GLOBAL) REPORT_COUNT       0x01 (1) Number of fields <-- Redundant: REPORT_COUNT is already 1
 81 42          (MAIN)   INPUT              0x00000042 (1 field x 4 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 1=Null 0=NonVolatile 0=Bitmap
 05 09          (GLOBAL) USAGE_PAGE         0x0009 Button Page
 19 01          (LOCAL)  USAGE_MINIMUM      0x00090001 Button 1 Primary/trigger (Selector, On/Off Control, Momentary Control, or One Shot Control)
@@ -411,42 +421,33 @@ A1 01        (MAIN)   COLLECTION         0x01 Application (Usage=0x00010005: Pag
 65 00          (GLOBAL) UNIT               0x00 No unit (0=None)  <-- Info: Consider replacing 65 00 with 64
 81 02          (MAIN)   INPUT              0x00000002 (14 fields x 1 bit) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
 06 00FF        (GLOBAL) USAGE_PAGE         0xFF00 Vendor-defined
-09 20          (LOCAL)  USAGE              0xFF000020 <-- Warning: Undocumented usage (document it by inserting 0020 into file FF00.conf)
-15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
-25 01          (GLOBAL) LOGICAL_MAXIMUM    0x01 (1) <-- Redundant: LOGICAL_MAXIMUM is already 1
-35 00          (GLOBAL) PHYSICAL_MINIMUM   0x00 (0) <-- Redundant: PHYSICAL_MINIMUM is already 0 <-- Info: Consider replacing 35 00 with 34
-46 3B01        (GLOBAL) PHYSICAL_MAXIMUM   0x013B (315)
-75 06          (GLOBAL) REPORT_SIZE        0x06 (6) Number of bits per field
-95 01          (GLOBAL) REPORT_COUNT       0x01 (1) Number of fields
-81 02          (MAIN)   INPUT              0x00000002 (1 field x 6 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
-05 01          (GLOBAL) USAGE_PAGE         0x0001 Generic Desktop Page
-09 33          (LOCAL)  USAGE              0x00010033 Rx (Dynamic Value)
-09 34          (LOCAL)  USAGE              0x00010034 Ry (Dynamic Value)
-15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
-26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255)
-75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field
-95 02          (GLOBAL) REPORT_COUNT       0x02 (2) Number of fields
-81 02          (MAIN)   INPUT              0x00000002 (2 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
-06 00FF        (GLOBAL) USAGE_PAGE         0xFF00 Vendor-defined
 09 21          (LOCAL)  USAGE              0xFF000021 <-- Warning: Undocumented usage (document it by inserting 0021 into file FF00.conf)
 15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
-26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255) <-- Redundant: LOGICAL_MAXIMUM is already 255
-75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field <-- Redundant: REPORT_SIZE is already 8
-95 36          (GLOBAL) REPORT_COUNT       0x36 (54) Number of fields
-81 02          (MAIN)   INPUT              0x00000002 (54 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
-85 05          (GLOBAL) REPORT_ID          0x05 (5)
+25 01          (GLOBAL) LOGICAL_MAXIMUM    0x01 (1) <-- Redundant: LOGICAL_MAXIMUM is already 1
+75 01          (GLOBAL) REPORT_SIZE        0x01 (1) Number of bits per field <-- Redundant: REPORT_SIZE is already 1
+95 0E          (GLOBAL) REPORT_COUNT       0x0E (14) Number of fields <-- Redundant: REPORT_COUNT is already 14
+81 02          (MAIN)   INPUT              0x00000002 (14 fields x 1 bit) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
 09 22          (LOCAL)  USAGE              0xFF000022 <-- Warning: Undocumented usage (document it by inserting 0022 into file FF00.conf)
 15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
-26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255) <-- Redundant: LOGICAL_MAXIMUM is already 255
-75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field <-- Redundant: REPORT_SIZE is already 8
-95 1F          (GLOBAL) REPORT_COUNT       0x1F (31) Number of fields
-91 02          (MAIN)   OUTPUT             0x00000002 (31 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
-85 03          (GLOBAL) REPORT_ID          0x03 (3)
-0A 2127        (LOCAL)  USAGE              0xFF002721 <-- Warning: Undocumented usage (document it by inserting 2721 into file FF00.conf)
+26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255)
+35 00          (GLOBAL) PHYSICAL_MINIMUM   0x00 (0) <-- Redundant: PHYSICAL_MINIMUM is already 0 <-- Info: Consider replacing 35 00 with 34
+46 3B01        (GLOBAL) PHYSICAL_MAXIMUM   0x013B (315)
+75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field
+95 34          (GLOBAL) REPORT_COUNT       0x34 (52) Number of fields
+81 02          (MAIN)   INPUT              0x00000002 (52 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
+85 02          (GLOBAL) REPORT_ID          0x02 (2)
+09 23          (LOCAL)  USAGE              0xFF000023 <-- Warning: Undocumented usage (document it by inserting 0023 into file FF00.conf)
 15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
 26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255) <-- Redundant: LOGICAL_MAXIMUM is already 255
 75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field <-- Redundant: REPORT_SIZE is already 8
 95 2F          (GLOBAL) REPORT_COUNT       0x2F (47) Number of fields
+91 02          (MAIN)   OUTPUT             0x00000002 (47 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
+85 03          (GLOBAL) REPORT_ID          0x03 (3)
+0A 2128        (LOCAL)  USAGE              0xFF002821 <-- Warning: Undocumented usage (document it by inserting 2821 into file FF00.conf)
+15 00          (GLOBAL) LOGICAL_MINIMUM    0x00 (0) <-- Redundant: LOGICAL_MINIMUM is already 0 <-- Info: Consider replacing 15 00 with 14
+26 FF00        (GLOBAL) LOGICAL_MAXIMUM    0x00FF (255) <-- Redundant: LOGICAL_MAXIMUM is already 255
+75 08          (GLOBAL) REPORT_SIZE        0x08 (8) Number of bits per field <-- Redundant: REPORT_SIZE is already 8
+95 2F          (GLOBAL) REPORT_COUNT       0x2F (47) Number of fields <-- Redundant: REPORT_COUNT is already 47
 B1 02          (MAIN)   FEATURE            0x00000002 (47 fields x 8 bits) 0=Data 1=Variable 0=Absolute 0=NoWrap 0=Linear 0=PrefState 0=NoNull 0=NonVolatile 0=Bitmap
 85 E0          (GLOBAL) REPORT_ID          0xE0 (224)
 06 80FF        (GLOBAL) USAGE_PAGE         0xFF80 Vendor-defined
@@ -467,7 +468,7 @@ typedef struct
 {
   uint8_t  reportId;                                 // Report ID = 0x03 (3)
                                                      // Collection: CA:GamePad
-  uint8_t  VEN_GamePad2721[47];                      // Usage 0xFF002721: , Value = 0 to 255, Physical = Value x 21 / 17
+  uint8_t  VEN_GamePad2821[47];                      // Usage 0xFF002821: , Value = 0 to 255, Physical = Value x 21 / 17
 } featureReport03_t;
 
 
@@ -495,6 +496,9 @@ typedef struct
   uint8_t  GD_GamePadY;                              // Usage 0x00010031: Y, Value = 0 to 255
   uint8_t  GD_GamePadZ;                              // Usage 0x00010032: Z, Value = 0 to 255
   uint8_t  GD_GamePadRz;                             // Usage 0x00010035: Rz, Value = 0 to 255
+  uint8_t  GD_GamePadRx;                             // Usage 0x00010033: Rx, Value = 0 to 255
+  uint8_t  GD_GamePadRy;                             // Usage 0x00010034: Ry, Value = 0 to 255
+  uint8_t  VEN_GamePad0020;                          // Usage 0xFF000020: , Value = 0 to 255
   uint8_t  GD_GamePadHatSwitch : 4;                  // Usage 0x00010039: Hat switch, Value = 0 to 7, Physical = Value x 45 in degrees
   uint8_t  BTN_GamePadButton1 : 1;                   // Usage 0x00090001: Button 1 Primary/trigger, Value = 0 to 1
   uint8_t  BTN_GamePadButton2 : 1;                   // Usage 0x00090002: Button 2 Secondary, Value = 0 to 1
@@ -510,30 +514,41 @@ typedef struct
   uint8_t  BTN_GamePadButton12 : 1;                  // Usage 0x0009000C: Button 12, Value = 0 to 1
   uint8_t  BTN_GamePadButton13 : 1;                  // Usage 0x0009000D: Button 13, Value = 0 to 1
   uint8_t  BTN_GamePadButton14 : 1;                  // Usage 0x0009000E: Button 14, Value = 0 to 1
-  uint8_t  VEN_GamePad0020 : 6;                      // Usage 0xFF000020: , Value = 0 to 1, Physical = Value x 315
-  uint8_t  GD_GamePadRx;                             // Usage 0x00010033: Rx, Value = 0 to 255, Physical = Value x 21 / 17
-  uint8_t  GD_GamePadRy;                             // Usage 0x00010034: Ry, Value = 0 to 255, Physical = Value x 21 / 17
-  uint8_t  VEN_GamePad0021[54];                      // Usage 0xFF000021: , Value = 0 to 255, Physical = Value x 21 / 17
+  uint8_t  VEN_GamePad0021 : 1;                      // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00211 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00212 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00213 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00214 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00215 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00216 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00217 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00218 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad00219 : 1;                     // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad002110 : 1;                    // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad002111 : 1;                    // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad002112 : 1;                    // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad002113 : 1;                    // Usage 0xFF000021: , Value = 0 to 1
+  uint8_t  VEN_GamePad0022[52];                      // Usage 0xFF000022: , Value = 0 to 255, Physical = Value x 21 / 17
 } inputReport01_t;
 
 
 //--------------------------------------------------------------------------------
-// Vendor-defined outputReport 05 (Device <-- Host)
+// Vendor-defined outputReport 02 (Device <-- Host)
 //--------------------------------------------------------------------------------
 
 typedef struct
 {
-  uint8_t  reportId;                                 // Report ID = 0x05 (5)
+  uint8_t  reportId;                                 // Report ID = 0x02 (2)
                                                      // Collection: CA:GamePad
-  uint8_t  VEN_GamePad0022[31];                      // Usage 0xFF000022: , Value = 0 to 255, Physical = Value x 21 / 17
-} outputReport05_t;
+  uint8_t  VEN_GamePad0023[47];                      // Usage 0xFF000023: , Value = 0 to 255, Physical = Value x 21 / 17
+} outputReport02_t;
 ```
 
 </details>
 
 ## HID Feature Reports
 
-### PS4 Feature Report
+### PS5 Feature Report
 
 TODO
 
@@ -549,11 +564,11 @@ TODO
 
 <!-- TODO
 <details markdown="1">
-<summary>Decoded (TODO)</summary>
+<summary>Decoded</summary>
 
-(Refer to the [PS4 feature report definition](../../protocols/ps4.md#feature-report) for decoding.)
+(Refer to the [PS5 feature report definition](../../protocols/ps5.md#feature-report) for decoding.)
 
-- Feature usage: `0x2721`
+- Feature usage: `0x2821`
 
 </details>
 -->

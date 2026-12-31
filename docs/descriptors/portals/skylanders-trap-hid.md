@@ -1,4 +1,4 @@
-# Universal Skylanders Trap Team Portal
+# Skylanders Traptanium Portal ("Universal")
 
 ## USB Descriptors
 

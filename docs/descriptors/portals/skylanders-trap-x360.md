@@ -1,4 +1,4 @@
-# Xbox 360 Skylanders Portal
+# Skylanders Traptanium Portal (Xbox 360)
 
 ## USB Descriptors
 
@@ -16,7 +16,7 @@ Connection Information:
 Device current bus speed: FullSpeed
 Device supports USB 1.1 specification
 Device supports USB 2.0 specification
-Device address: 0x0016
+Device address: 0x0006
 Current configuration value: 0x00
 Number of open pipes: 0
 
@@ -33,10 +33,10 @@ Device Descriptor:
 0x08	bMaxPacketSize0   (8 bytes)
 0x1430	idVendor
 0x1F17	idProduct
-0x0128	bcdDevice
+0x021B	bcdDevice
 0x01	iManufacturer   "Activision"
 0x02	iProduct        "Spyro Portal"
-0x03	iSerialNumber   "0100FEF4"
+0x03	iSerialNumber   "121432EF"
 0x01	bNumConfigurations
 
 
@@ -87,8 +87,8 @@ Endpoint Descriptor:
 0x05	bDescriptorType
 0x02	bEndpointAddress  (OUT endpoint 2)
 0x03	bmAttributes      (Transfer: Interrupt / Synch: None / Usage: Data)
-0x0020	wMaxPacketSize    (1 x 32 bytes)
-0x08	bInterval         (8 frames)
+0x0040	wMaxPacketSize    (1 x 64 bytes)
+0x04	bInterval         (4 frames)
 
 Interface Descriptor:
 ------------------------------
@@ -204,7 +204,7 @@ Index  LANGID  String
 0x00   0x0000  0x0409
 0x01   0x0409  "Activision"
 0x02   0x0409  "Spyro Portal"
-0x03   0x0409  "0100FEF4"
+0x03   0x0409  "121432EF"
 0x04   0x0409  "Xbox Security Method 3, Version 1.00, � 2005 Microsoft Corporation. All rights reserved."
 
 ------------------------------
@@ -212,38 +212,27 @@ Index  LANGID  String
 Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
-Generic USB Hub
-Generic USB Hub
-Spyro Portal (VID=0x1430 PID=0x1F17) Port: 1
+Spyro Portal (VID=0x1430 PID=0x1F17) Port: 3
 
-Running on: Windows 10 or greater (Build Version 22631)
+Running on: Windows 10 or greater (Build Version 19045)
 
-Brought to you by TDD v2.19.0, Dec  5 2023, 12:08:38
+Brought to you by TDD v2.17.0, Feb 23 2021, 14:04:02
 ```
 
 </details>
 
 ## XUSB Capabilities
 
+TODO
+
+<!--
 <details markdown="1">
 <summary>From XUSB Driver</summary>
 
 Retrieved from the XUSB driver via [SharpXusb](https://github.com/TheNathannator/SharpXusb)'s test app.
 
 ```plain
-Type:         0x01 (Gamepad)
-SubType:      0x24 (36)
-Flags:        0x000C (Voice, PluginModules)
-VendorId:     0x1430
-ProductId:    0x1F17
-Revision:     0x0128
-Buttons:      0x0000
-Triggers:     L: 0x00  R: 0x00
-LeftThumb:    X: 0x0000  Y: 0x0000
-RightThumb:   X: 0x0000  Y: 0x0000
-Ext:          0x00-00-00-00-00-00
-LeftMotorSpeed:   0x00
-RightMotorSpeed:  0x00
 ```
 
 </details>
+-->

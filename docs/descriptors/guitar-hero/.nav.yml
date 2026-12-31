@@ -1,1 +1,5 @@
-title: Guitar Hero Devices
+title: Guitar Hero
+nav:
+  - "guitar*"
+  - "drumkit*"
+  - "*"

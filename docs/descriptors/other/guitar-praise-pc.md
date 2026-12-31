@@ -1,4 +1,4 @@
-# PC Guitar Praise Guitar Descriptors
+# Guitar Praise Guitar (PC)
 
 ## USB Descriptors
 

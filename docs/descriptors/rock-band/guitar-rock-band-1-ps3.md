@@ -1,6 +1,4 @@
-# PS3 Guitar Hero World Tour Drumkit ("RedOctane MIDI Drum") Descriptors
-
-Some Guitar Hero World Tour drumkits have "RedOctane MIDI Drum" as their manufacturer.
+# Rock Band 1 Guitar (PS3)
 
 ## USB Descriptors
 
@@ -10,15 +8,14 @@ Some Guitar Hero World Tour drumkits have "RedOctane MIDI Drum" as their manufac
 Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
 
 ```plain
-Information for device GuitarHero for Playstation (R) 3 (VID=0x12BA PID=0x0120):
+Information for device Harmonix Guitar for PlayStation®3 (VID=0x12BA PID=0x0200):
 
 ------------------------------
 Connection Information:
 ------------------------------
 Device current bus speed: FullSpeed
 Device supports USB 1.1 specification
-Device supports USB 2.0 specification
-Device address: 0x0002
+Device address: 0x0006
 Current configuration value: 0x01
 Number of open pipes: 2
 
@@ -28,16 +25,16 @@ Device Descriptor:
 ------------------------------
 0x12	bLength
 0x01	bDescriptorType
-0x0100	bcdUSB
+0x0110	bcdUSB
 0x00	bDeviceClass
 0x00	bDeviceSubClass
 0x00	bDeviceProtocol
-0x40	bMaxPacketSize0   (64 bytes)
+0x08	bMaxPacketSize0   (8 bytes)
 0x12BA	idVendor
-0x0120	idProduct
-0x0108	bcdDevice
-0x01	iManufacturer   "RedOctane MIDI Drum"
-0x02	iProduct        "GuitarHero for Playstation (R) 3"
+0x0200	idProduct
+0x0313	bcdDevice
+0x01	iManufacturer   "Licensed by Sony Computer Entertainment America"
+0x02	iProduct        "Harmonix Guitar for PlayStation®3"
 0x00	iSerialNumber
 0x01	bNumConfigurations
 
@@ -52,7 +49,7 @@ Configuration Descriptor:
 0x01	bConfigurationValue
 0x00	iConfiguration
 0x80	bmAttributes   (Bus-powered Device)
-0x19	bMaxPower      (50 mA)
+0x32	bMaxPower      (100 mA)
 
 Interface Descriptor:
 ------------------------------
@@ -70,7 +67,7 @@ HID Descriptor:
 ------------------------------
 0x09	bLength
 0x21	bDescriptorType
-0x0110	bcdHID
+0x0101	bcdHID
 0x00	bCountryCode
 0x01	bNumDescriptors
 0x22	bDescriptorType   (Report descriptor)
@@ -92,7 +89,7 @@ Endpoint Descriptor:
 0x02	bEndpointAddress  (OUT endpoint 2)
 0x03	bmAttributes      (Transfer: Interrupt / Synch: None / Usage: Data)
 0x0040	wMaxPacketSize    (1 x 64 bytes)
-0x0A	bInterval         (10 frames)
+0x01	bInterval         (1 frames)
 
 Microsoft OS Descriptor is not available. Error code: 0x0000001F
 
@@ -102,19 +99,20 @@ String Descriptor Table
 --------------------------------
 Index  LANGID  String
 0x00   0x0000  0x0409
-0x01   0x0409  "RedOctane MIDI Drum"
-0x02   0x0409  "GuitarHero for Playstation (R) 3"
+0x01   0x0409  "Licensed by Sony Computer Entertainment America"
+0x02   0x0409  "Harmonix Guitar for PlayStation®3"
 
 ------------------------------
 
 Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
-GuitarHero for Playstation (R) 3 (VID=0x12BA PID=0x0120) Port: 6
+Generic USB Hub
+Harmonix Guitar for PlayStation®3 (VID=0x12BA PID=0x0200) Port: 1
 
-Running on: Windows 10 or greater (Build Version 26200)
+Running on: Windows 10 or greater (Build Version 19045)
 
-Brought to you by TDD v2.19.0, Dec  5 2023, 12:08:38
+Brought to you by TDD v2.17.0, Feb 23 2021, 14:04:02
 ```
 
 </details>
@@ -124,7 +122,7 @@ Brought to you by TDD v2.19.0, Dec  5 2023, 12:08:38
 <details markdown="1">
 <summary>Raw bytes</summary>
 
-Dumped with usbhid-dump on Linux.
+Reconstructed with hidapi on Windows.
 
 ```plain
 05 01 09 05 A1 01 15 00 25 01 35 00 45 01 75 01 95 0D 05 09 19 01 29 0D 81 02 95 03 81 01 05 01
@@ -268,10 +266,10 @@ typedef struct
   uint8_t  VEN_GamePad0029;                          // Usage 0xFF000029: , Value = 0 to 255, Physical = Value
   uint8_t  VEN_GamePad002A;                          // Usage 0xFF00002A: , Value = 0 to 255, Physical = Value
   uint8_t  VEN_GamePad002B;                          // Usage 0xFF00002B: , Value = 0 to 255, Physical = Value
-  uint16_t VEN_GamePad002C;                          // Usage 0xFF00002C: , Value = 0 to 1023, Physical = Value
-  uint16_t VEN_GamePad002D;                          // Usage 0xFF00002D: , Value = 0 to 1023, Physical = Value
-  uint16_t VEN_GamePad002E;                          // Usage 0xFF00002E: , Value = 0 to 1023, Physical = Value
-  uint16_t VEN_GamePad002F;                          // Usage 0xFF00002F: , Value = 0 to 1023, Physical = Value
+  uint16_t VEN_GamePad002C;                          // Usage 0xFF00002C: , Value = 0 to 1023, Physical = Value <-- Error: Field not aligned on 16-bit boundary <-- Info: Need 8 padding bits before this field
+  uint16_t VEN_GamePad002D;                          // Usage 0xFF00002D: , Value = 0 to 1023, Physical = Value <-- Error: Field not aligned on 16-bit boundary <-- Info: Need 8 padding bits before this field
+  uint16_t VEN_GamePad002E;                          // Usage 0xFF00002E: , Value = 0 to 1023, Physical = Value <-- Error: Field not aligned on 16-bit boundary <-- Info: Need 8 padding bits before this field
+  uint16_t VEN_GamePad002F;                          // Usage 0xFF00002F: , Value = 0 to 1023, Physical = Value <-- Error: Field not aligned on 16-bit boundary <-- Info: Need 8 padding bits before this field
 } inputReport_t;
 
 
@@ -297,7 +295,7 @@ typedef struct
 <summary>Raw bytes</summary>
 
 ```plain
-21 26 01 07 00 00 00 00
+21 26 01 00 00 00 00 00
 ```
 
 </details>
@@ -305,8 +303,10 @@ typedef struct
 <details markdown="1">
 <summary>Decoded</summary>
 
+(Refer to the [PS3 feature report definition](../../protocols/ps3.md#feature-report) for decoding.)
+
 - Feature usage: `0x2621`
 - Protocol version: `0x01`
-- Supported features: pressure, motion, LEDs (`0x07`)
+- Supported features: none (`0x00`)
 
 </details>

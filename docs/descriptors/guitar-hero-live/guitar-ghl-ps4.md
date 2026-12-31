@@ -1,4 +1,4 @@
-# PS4 Guitar Hero Live Guitar Descriptors
+# Guitar Hero Live Guitar (PS4)
 
 ## USB Descriptors
 

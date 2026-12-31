@@ -1,4 +1,4 @@
-# Xbox 360 Lego Dimensions Portal
+# Lego Dimensions Portal (Xbox 360)
 
 ## USB Descriptors
 
