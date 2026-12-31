@@ -1,3 +1,13 @@
+# Universal Skylanders Trap Team Portal
+
+## USB Descriptors
+
+<details markdown="1">
+<summary>TDD Output</summary>
+
+Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
+
+```plain
 Information for device Spyro Porta (VID=0x1430 PID=0x0150):
 
 ------------------------------
@@ -17,9 +27,9 @@ Device Descriptor:
 0x12	bLength
 0x01	bDescriptorType
 0x0200	bcdUSB
-0x00	bDeviceClass      
-0x00	bDeviceSubClass   
-0x00	bDeviceProtocol   
+0x00	bDeviceClass
+0x00	bDeviceSubClass
+0x00	bDeviceProtocol
 0x40	bMaxPacketSize0   (64 bytes)
 0x1430	idVendor
 0x0150	idProduct
@@ -50,8 +60,8 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x02	bNumEndPoints
 0x03	bInterfaceClass      (Human Interface Device Class)
-0x00	bInterfaceSubClass   
-0x00	bInterfaceProtocol   
+0x00	bInterfaceSubClass
+0x00	bInterfaceProtocol
 0x00	iInterface
 
 HID Descriptor:
@@ -89,13 +99,13 @@ Microsoft OS Descriptor is not available. Error code: 0x0000001F
 String Descriptor Table
 --------------------------------
 Index  LANGID  String
-0x00   0x0000  0x0409 
+0x00   0x0000  0x0409
 0x01   0x0409  "Activision"
 0x02   0x0409  "Spyro Porta"
 
 ------------------------------
 
-Connection path for device: 
+Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
 Spyro Porta (VID=0x1430 PID=0x0150) Port: 3
@@ -103,3 +113,36 @@ Spyro Porta (VID=0x1430 PID=0x0150) Port: 3
 Running on: Windows 10 or greater (Build Version 19045)
 
 Brought to you by TDD v2.17.0, Feb 23 2021, 14:04:02
+```
+
+</details>
+
+## HID Report Descriptor
+
+<details markdown="1">
+<summary>Raw bytes</summary>
+
+Dumped with usbhid-dump on Linux.
+
+-OR-
+
+Reconstructed with hidapi on Windows.
+
+```plain
+```
+
+</details>
+
+<details markdown="1">
+<summary>Decoded</summary>
+
+Decoded with [hidrdd](https://github.com/abend0c1/hidrdd).
+
+```cpp
+```
+
+</details>
+
+## HID Feature Reports
+
+(Omit if none.)
