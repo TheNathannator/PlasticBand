@@ -23,7 +23,9 @@ markdown_extensions:
 
 plugins:
   - search
-  - awesome-nav
+  - awesome-nav:
+      logs:
+        no_matches: info
 
 theme:
   name: mkdocs
