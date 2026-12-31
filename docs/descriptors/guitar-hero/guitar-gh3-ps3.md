@@ -1,4 +1,4 @@
-# Guitar Hero 3 Les Paul Guitar (PS3)
+# RedOctane Guitar Hero 3 Les Paul Guitar (PS3)
 
 ## USB Descriptors
 

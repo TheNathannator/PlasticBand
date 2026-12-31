@@ -1,4 +1,4 @@
-# Guitar Hero 5 / Band Hero Drumkit (PS3)
+# RedOctane Guitar Hero 5 / Band Hero Drumkit (PS3)
 
 ## USB Descriptors
 

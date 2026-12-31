@@ -1,4 +1,4 @@
-# Guitar Hero 5 / Band Hero Guitar (PS3)
+# RedOctane Guitar Hero 5 / Band Hero Guitar (PS3)
 
 ## USB Descriptors
 

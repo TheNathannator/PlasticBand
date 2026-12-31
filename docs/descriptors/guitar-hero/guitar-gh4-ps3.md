@@ -1,4 +1,4 @@
-# Guitar Hero World Tour Guitar (PS3)
+# RedOctane Guitar Hero World Tour Guitar (PS3)
 
 ## USB Descriptors
 

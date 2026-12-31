@@ -1,4 +1,4 @@
-# Guitar Hero Warriors of Rock Guitar (PS3)
+# RedOctane Guitar Hero Warriors of Rock Guitar (PS3)
 
 ## USB Descriptors
 

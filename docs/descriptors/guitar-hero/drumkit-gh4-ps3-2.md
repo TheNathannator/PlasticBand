@@ -1,4 +1,4 @@
-# Guitar Hero World Tour "RedOctane MIDI Drum" (PS3)
+# RedOctane Guitar Hero World Tour "RedOctane MIDI Drum" (PS3)
 
 Some Guitar Hero World Tour drumkits have "RedOctane MIDI Drum" as their manufacturer.
 
