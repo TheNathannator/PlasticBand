@@ -33,7 +33,7 @@ Dumped with usbhid-dump on Linux.
 
 -OR-
 
-Reconstructed by hidapi on Windows.
+Reconstructed with hidapi on Windows.
 
 ```plain
 ```
@@ -67,8 +67,8 @@ Decoded with [hidrdd](https://github.com/abend0c1/hidrdd).
 
 (Refer to the [PS3 feature report definition](../../protocols/ps3.md#feature-report) for decoding.)
 
-- Feature usage: `0xXXXX`
-- Protocol version: `0xXX`
-- Supported features: pressure? motion? LEDs? (`0xXX`)
+- Feature usage: `0x2621`
+- Protocol version: `0x01`
+- Supported features: pressure? motion? LEDs? (`0x0X`)
 
 </details>

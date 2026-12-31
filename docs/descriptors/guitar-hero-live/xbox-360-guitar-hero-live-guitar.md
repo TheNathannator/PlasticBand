@@ -1,3 +1,13 @@
+# Xbox 360 Guitar Hero Live Guitar Descriptors
+
+## USB Descriptors
+
+<details markdown="1">
+<summary>TDD Output</summary>
+
+Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
+
+```plain
 Information for device Guitar Hero  (VID=0x1430 PID=0x070B):
 
 ------------------------------
@@ -18,8 +28,8 @@ Device Descriptor:
 0x01	bDescriptorType
 0x0200	bcdUSB
 0xFF	bDeviceClass      (Vendor specific)
-0xFF	bDeviceSubClass   
-0xFF	bDeviceProtocol   
+0xFF	bDeviceSubClass
+0xFF	bDeviceProtocol
 0x08	bMaxPacketSize0   (8 bytes)
 0x1430	idVendor
 0x070B	idProduct
@@ -50,17 +60,17 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x02	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0x5D	bInterfaceSubClass   
-0x01	bInterfaceProtocol   
+0x5D	bInterfaceSubClass
+0x01	bInterfaceProtocol
 0x00	iInterface
 
 Unknown Descriptor:
 ------------------------------
 0x11	bLength
 0x21	bDescriptorType
-Hex dump: 
-0x11 0x21 0x10 0x01 0x07 0x25 0x81 0x14 0x03 0x03 
-0x03 0x04 0x13 0x01 0x08 0x03 0x03 
+Hex dump:
+0x11 0x21 0x10 0x01 0x07 0x25 0x81 0x14 0x03 0x03
+0x03 0x04 0x13 0x01 0x08 0x03 0x03
 
 Endpoint Descriptor:
 ------------------------------
@@ -88,18 +98,18 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x04	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0x5D	bInterfaceSubClass   
-0x03	bInterfaceProtocol   
+0x5D	bInterfaceSubClass
+0x03	bInterfaceProtocol
 0x00	iInterface
 
 Unknown Descriptor:
 ------------------------------
 0x1B	bLength
 0x21	bDescriptorType
-Hex dump: 
-0x1B 0x21 0x00 0x01 0x01 0x01 0x82 0x40 0x01 0x02 
-0x20 0x16 0x83 0x00 0x00 0x00 0x00 0x00 0x00 0x16 
-0x03 0x00 0x00 0x00 0x00 0x00 0x00 
+Hex dump:
+0x1B 0x21 0x00 0x01 0x01 0x01 0x82 0x40 0x01 0x02
+0x20 0x16 0x83 0x00 0x00 0x00 0x00 0x00 0x00 0x16
+0x03 0x00 0x00 0x00 0x00 0x00 0x00
 
 Endpoint Descriptor:
 ------------------------------
@@ -145,16 +155,16 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x01	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0x5D	bInterfaceSubClass   
-0x02	bInterfaceProtocol   
+0x5D	bInterfaceSubClass
+0x02	bInterfaceProtocol
 0x00	iInterface
 
 Unknown Descriptor:
 ------------------------------
 0x09	bLength
 0x21	bDescriptorType
-Hex dump: 
-0x09 0x21 0x00 0x01 0x01 0x22 0x84 0x07 0x00 
+Hex dump:
+0x09 0x21 0x00 0x01 0x01 0x22 0x84 0x07 0x00
 
 Endpoint Descriptor:
 ------------------------------
@@ -173,16 +183,16 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x00	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0xFD	bInterfaceSubClass   
-0x13	bInterfaceProtocol   
+0xFD	bInterfaceSubClass
+0x13	bInterfaceProtocol
 0x04	iInterface   "Xbox Security Method 3, Version 1.00, © 2005 Microsoft Corporation. All rights reserved."
 
 Unknown Descriptor:
 ------------------------------
 0x06	bLength
 0x41	bDescriptorType
-Hex dump: 
-0x06 0x41 0x00 0x01 0x01 0x03 
+Hex dump:
+0x06 0x41 0x00 0x01 0x01 0x03
 
 Microsoft OS Descriptor is not available. Error code: 0x0000001F
 
@@ -191,7 +201,7 @@ Microsoft OS Descriptor is not available. Error code: 0x0000001F
 String Descriptor Table
 --------------------------------
 Index  LANGID  String
-0x00   0x0000  0x0409 
+0x00   0x0000  0x0409
 0x01   0x0409  "ACtivision"
 0x02   0x0409  "Guitar Hero "
 0x03   0x0409  "56DEBA43"
@@ -199,7 +209,7 @@ Index  LANGID  String
 
 ------------------------------
 
-Connection path for device: 
+Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
 Guitar Hero  (VID=0x1430 PID=0x070B) Port: 6
@@ -207,3 +217,31 @@ Guitar Hero  (VID=0x1430 PID=0x070B) Port: 6
 Running on: Windows 10 or greater (Build Version 26200)
 
 Brought to you by TDD v2.19.0, Dec  5 2023, 12:08:38
+```
+
+</details>
+
+## XUSB Capabilities
+
+<details markdown="1">
+<summary>From XUSB Driver</summary>
+
+Retrieved from the XUSB driver via [SharpXusb](https://github.com/TheNathannator/SharpXusb)'s test app.
+
+```plain
+Type:         0x01 (Gamepad)
+SubType:      0x07 (GuitarAlternate)
+Flags:        0x001C (Voice, PluginModules, NoNavigation)
+VendorId:     0x1430
+ProductId:    0x070B
+Revision:     0x0116
+Buttons:      0x0000 (0)
+Triggers:     L: 0x00  R: 0x00
+LeftThumb:    X: 0x0000  Y: 0x0000
+RightThumb:   X: 0x0000  Y: 0x0000
+Ext:          0x00-00-00-00-70-00
+LeftMotorSpeed:   0x00
+RightMotorSpeed:  0x00
+```
+
+</details>

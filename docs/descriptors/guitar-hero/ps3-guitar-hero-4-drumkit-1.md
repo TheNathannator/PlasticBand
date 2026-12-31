@@ -122,7 +122,7 @@ Brought to you by TDD v2.17.0, Feb 23 2021, 14:04:02
 <details markdown="1">
 <summary>Raw bytes</summary>
 
-Reconstructed by hidapi on Windows.
+Reconstructed with hidapi on Windows.
 
 ```plain
 05 01 09 05 A1 01 15 00 25 01 35 00 45 01 75 01 95 0D 05 09 19 01 29 0D 81 02 95 03 81 01 05 01

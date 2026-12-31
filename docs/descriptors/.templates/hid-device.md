@@ -33,7 +33,7 @@ Dumped with usbhid-dump on Linux.
 
 -OR-
 
-Reconstructed by hidapi on Windows.
+Reconstructed with hidapi on Windows.
 
 ```plain
 ```
