@@ -119,6 +119,9 @@ Brought to you by TDD v2.17.0, Feb 23 2021, 14:04:02
 
 ## HID Report Descriptor
 
+TODO
+
+<!--
 <details markdown="1">
 <summary>Raw bytes</summary>
 
@@ -142,7 +145,10 @@ Decoded with [hidrdd](https://github.com/abend0c1/hidrdd).
 ```
 
 </details>
+-->
 
+<!-- TODO
 ## HID Feature Reports
 
 (Omit if none.)
+-->
