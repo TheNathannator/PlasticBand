@@ -1,7 +1,15 @@
-Internally, this device is actually just a USB hub with a microphone and a xbox 360 gamepad plugged into it, so both descriptors are given below.
+# Mad Catz Microphone Integrated Controller (Xbox 360)
 
-The Gamepad:
+## USB Descriptors
 
+This controller is functionally just a USB hub that has both a microphone and an Xbox 360 gamepad plugged into it. Descriptors for both are included here.
+
+<details markdown="1">
+<summary>Gamepad</summary>
+
+Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
+
+```plain
 Information for device Mad Catz M.I.C. (VID=0x0738 PID=0x9810):
 
 ------------------------------
@@ -22,8 +30,8 @@ Device Descriptor:
 0x01	bDescriptorType
 0x0200	bcdUSB
 0xFF	bDeviceClass      (Vendor specific)
-0xFF	bDeviceSubClass   
-0xFF	bDeviceProtocol   
+0xFF	bDeviceSubClass
+0xFF	bDeviceProtocol
 0x08	bMaxPacketSize0   (8 bytes)
 0x0738	idVendor
 0x9810	idProduct
@@ -54,17 +62,17 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x02	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0x5D	bInterfaceSubClass   
-0x01	bInterfaceProtocol   
+0x5D	bInterfaceSubClass
+0x01	bInterfaceProtocol
 0x00	iInterface
 
 Unknown Descriptor:
 ------------------------------
 0x11	bLength
 0x21	bDescriptorType
-Hex dump: 
-0x11 0x21 0x10 0x01 0x01 0x25 0x81 0x14 0x03 0x03 
-0x03 0x04 0x13 0x02 0x08 0x03 0x03 
+Hex dump:
+0x11 0x21 0x10 0x01 0x01 0x25 0x81 0x14 0x03 0x03
+0x03 0x04 0x13 0x02 0x08 0x03 0x03
 
 Endpoint Descriptor:
 ------------------------------
@@ -92,18 +100,18 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x04	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0x5D	bInterfaceSubClass   
-0x03	bInterfaceProtocol   
+0x5D	bInterfaceSubClass
+0x03	bInterfaceProtocol
 0x00	iInterface
 
 Unknown Descriptor:
 ------------------------------
 0x1B	bLength
 0x21	bDescriptorType
-Hex dump: 
-0x1B 0x21 0x10 0x01 0x01 0x01 0x83 0x40 0x01 0x04 
-0x20 0x16 0x85 0x00 0x00 0x00 0x00 0x00 0x00 0x16 
-0x05 0x00 0x00 0x00 0x00 0x00 0x00 
+Hex dump:
+0x1B 0x21 0x10 0x01 0x01 0x01 0x83 0x40 0x01 0x04
+0x20 0x16 0x85 0x00 0x00 0x00 0x00 0x00 0x00 0x16
+0x05 0x00 0x00 0x00 0x00 0x00 0x00
 
 Endpoint Descriptor:
 ------------------------------
@@ -149,16 +157,16 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x01	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0x5D	bInterfaceSubClass   
-0x02	bInterfaceProtocol   
+0x5D	bInterfaceSubClass
+0x02	bInterfaceProtocol
 0x00	iInterface
 
 Unknown Descriptor:
 ------------------------------
 0x09	bLength
 0x21	bDescriptorType
-Hex dump: 
-0x09 0x21 0x10 0x01 0x01 0x22 0x86 0x07 0x00 
+Hex dump:
+0x09 0x21 0x10 0x01 0x01 0x22 0x86 0x07 0x00
 
 Endpoint Descriptor:
 ------------------------------
@@ -177,31 +185,31 @@ Interface Descriptor:
 0x00	bAlternateSetting
 0x00	bNumEndPoints
 0xFF	bInterfaceClass      (Vendor specific)
-0xFD	bInterfaceSubClass   
-0x13	bInterfaceProtocol   
+0xFD	bInterfaceSubClass
+0x13	bInterfaceProtocol
 0x04	iInterface   "Xbox Security Method 3, Version 1.00, � 2005 Microsoft Corporation. All rights reserved."
 
 Unknown Descriptor:
 ------------------------------
 0x06	bLength
 0x41	bDescriptorType
-Hex dump: 
-0x06 0x41 0x00 0x01 0x01 0x03 
+Hex dump:
+0x06 0x41 0x00 0x01 0x01 0x03
 
 Microsoft OS Descriptor:
 ------------------------------
 0x12	bLength
 0x03	bDescriptorType
-Hex dump: 
-0x12 0x03 0x4D 0x00 0x53 0x00 0x46 0x00 0x54 0x00 
-0x31 0x00 0x30 0x00 0x30 0x00 0x90 0x00 
+Hex dump:
+0x12 0x03 0x4D 0x00 0x53 0x00 0x46 0x00 0x54 0x00
+0x31 0x00 0x30 0x00 0x30 0x00 0x90 0x00
 
 
 --------------------------------
 String Descriptor Table
 --------------------------------
 Index  LANGID  String
-0x00   0x0000  0x0409 
+0x00   0x0000  0x0409
 0x01   0x0409  "Mad Catz, Inc."
 0x02   0x0409  "Mad Catz M.I.C."
 0x03   0x0409  "0737DF70"
@@ -209,7 +217,7 @@ Index  LANGID  String
 
 ------------------------------
 
-Connection path for device: 
+Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
 Generic USB Hub
@@ -219,9 +227,16 @@ Mad Catz M.I.C. (VID=0x0738 PID=0x9810) Port: 2
 Running on: Windows 10 or greater (Build Version 22631)
 
 Brought to you by TDD v2.19.0, Dec  5 2023, 12:08:38
+```
 
-The Microphone:
+</details>
 
+<details markdown="1">
+<summary>Microphone</summary>
+
+Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
+
+```plain
 Information for device Mad Catz USB microphone (VID=0x0738 PID=0x9810):
 
 ------------------------------
@@ -241,9 +256,9 @@ Device Descriptor:
 0x12	bLength
 0x01	bDescriptorType
 0x0200	bcdUSB
-0x00	bDeviceClass      
-0x00	bDeviceSubClass   
-0x00	bDeviceProtocol   
+0x00	bDeviceClass
+0x00	bDeviceSubClass
+0x00	bDeviceProtocol
 0x08	bMaxPacketSize0   (8 bytes)
 0x0738	idVendor
 0x9810	idProduct
@@ -309,7 +324,7 @@ AC Feature Unit Descriptor:
 0x02	bUnitID
 0x0D	bSourceID
 0x01	bControlSize
-bmaControls: 
+bmaControls:
  0x03	Channel(0) - Mute / Volume
  0x00	Channel(1)
 0x00	iFeature
@@ -402,14 +417,14 @@ Microsoft OS Descriptor is not available. Error code: 0x0000001F
 String Descriptor Table
 --------------------------------
 Index  LANGID  String
-0x00   0x0000  0x0409 
+0x00   0x0000  0x0409
 0x01   0x0409  "Mad Catz, Inc."
 0x02   0x0409  "Mad Catz USB microphone"
 0x03   0x0409  "G10 v0.7.0.0"
 
 ------------------------------
 
-Connection path for device: 
+Connection path for device:
 USB xHCI Compliant Host Controller
 Root Hub
 Generic USB Hub
@@ -419,3 +434,22 @@ Mad Catz USB microphone (VID=0x0738 PID=0x9810) Port: 4
 Running on: Windows 10 or greater (Build Version 22631)
 
 Brought to you by TDD v2.19.0, Dec  5 2023, 12:08:38
+```
+
+</details>
+
+## XUSB Capabilities
+
+TODO
+
+<!--
+<details markdown="1">
+<summary>From XUSB Driver</summary>
+
+Retrieved from the XUSB driver via [SharpXusb](https://github.com/TheNathannator/SharpXusb)'s test app.
+
+```plain
+```
+
+</details>
+-->

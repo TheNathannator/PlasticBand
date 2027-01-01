@@ -1,10 +1,63 @@
-Arrival:
+# Microsoft Xbox One Wireless Controller (Model 1697)
+
+## USB Descriptors
+
+TODO
+
+<!--
+<details markdown="1">
+<summary>TDD Output</summary>
+
+Collected with [TDD](https://www.thesycon.de/eng/usb_descriptordumper.shtml) on Windows.
+
+```plain
+```
+
+</details>
+
+-OR-
+
+<details markdown="1">
+<summary>dmesg output</summary>
+
+Collected with dmesg on Linux.
+
+```plain
+```
+
+</details>
+-->
+
+## GIP Hello
+
+<details markdown="1">
+<summary>Raw bytes</summary>
+
+```plain
 xx-xx-xx-xx-xx-xx-xx-xx-5E-04-DD-02-02-00-03-00-51-09-00-00-02-01-01-00-01-00-01-00
+```
 
-- Vendor ID: 0x045E
-- Product ID: 0x02DD
+</details>
 
-Descriptor:
+<details markdown="1">
+<summary>Decoded</summary>
+
+- Vendor ID: `0x045E`
+- Product ID: `0x02DD`
+- Firmware version: 2.3.2385.0
+- Hardware version: 2.1
+- RF protocol version: 1.0
+- Security protocol version: 1.0
+- GIP version: 1.0
+
+</details>
+
+## GIP Metadata
+
+<details markdown="1">
+<summary>Raw bytes</summary>
+
+```plain
 10-00-01-00-00-00-00-00-00-00-00-00-00-00-D6-00-97-00-16-00-37-00-38-00-41-00-49-00-66-00-00-00
 00-00-00-00-00-00-08-01-00-00-00-01-00-01-00-01-00-02-00-01-00-03-00-02-00-00-00-02-00-01-00-02
 00-02-00-02-00-03-00-00-08-01-02-03-04-06-07-0C-1E-07-01-04-05-06-0A-0C-1E-01-1A-00-57-69-6E-64
@@ -12,8 +65,16 @@ Descriptor:
 45-B6-45-BB-A5-26-D6-2C-40-2E-08-DF-07-E1-45-A5-AB-A3-12-7A-F1-97-B5-E7-1F-F3-B8-86-73-E9-40-A9
 F8-2F-21-26-3A-CF-B7-02-17-00-20-0E-00-01-00-10-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-17
 00-09-3C-00-01-00-08-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
+```
 
-Decompiled JSON:
+</details>
+
+<details markdown="1">
+<summary>Decoded</summary>
+
+Decoded using the [gip-metadata-compiler](https://github.com/TheNathannator/PlasticBand/tree/main/tools/crates/gip-metadata-compiler) tool.
+
+```json
 {
   "MetadataHeader": {
     "MajorVersion": 1,
@@ -61,3 +122,6 @@ Decompiled JSON:
     }
   ]
 }
+```
+
+</details>
