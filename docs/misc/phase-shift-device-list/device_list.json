@@ -1,0 +1,2857 @@
+[
+  {
+    "name": "Controller (Xbox 360 Wireless Receiver for Windows)",
+    "friendlyName": "Xbox 360 Wireless Generic Drumkit 4 Lane (O)",
+    "vendorId": "0x045E",
+    "productId": "0x0719",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 0,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "back": 6,
+      "start": 7,
+      "kick1": 4,
+      "kick2": 8,
+      "cymbal": 5,
+      "tom": 9
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (XBOX 360 For Windows)",
+    "friendlyName": "Xbox 360 Wireless Generic Drumkit 4 Lane (U)",
+    "vendorId": "0x045E",
+    "productId": "0x0291",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 0,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "back": 6,
+      "start": 7,
+      "kick1": 4,
+      "kick2": 8,
+      "cymbal": 5,
+      "tom": 9
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Xbox 360 Wireless Receiver for Windows)",
+    "friendlyName": "Xbox 360 Wireless Generic Drumkit 5 Lane (O)",
+    "vendorId": "0x045E",
+    "productId": "0x0719",
+    "magicButton": 8,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 0,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 5,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (XBOX 360 For Windows)",
+    "friendlyName": "Xbox 360 Wireless Generic Drumkit 5 Lane (U)",
+    "vendorId": "0x045E",
+    "productId": "0x0291",
+    "magicButton": 8,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 0,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 5,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "GuitarHero for Playstation (R) 3",
+    "friendlyName": "PS3 Wireless Guitar Hero WT Drums",
+    "vendorId": "0x12BA",
+    "productId": "0x0120",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 0,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 5,
+      "back": 8,
+      "start": 9,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero3 for PlayStation (R) 3",
+    "friendlyName": "PS3 Wired Guitar Hero WT Drums",
+    "vendorId": "0x12BA",
+    "productId": "0x0120",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 0,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 5,
+      "back": 8,
+      "start": 9,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Drum kit for PlayStation\uFFFD3",
+    "friendlyName": "PS3 Wireless Rockband 2 Drum Kit",
+    "vendorId": "0x12BA",
+    "productId": "0x0210",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "back": 8,
+      "start": 9,
+      "kick1": 4,
+      "kick2": 5,
+      "cymbal": 11,
+      "tom": 10
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Drum Kit for PlayStation(R)3",
+    "friendlyName": "PS3 Wireless Rockband 2 Drum Kit",
+    "vendorId": "0x12BA",
+    "productId": "0x0210",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "back": 8,
+      "start": 9,
+      "kick1": 4,
+      "kick2": 5,
+      "cymbal": 11,
+      "tom": 10
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Drum kit for PlayStation\uFFFD3",
+    "friendlyName": "PS3 Rockband 2 Drum Kit Via MIDI MPA",
+    "vendorId": "0x12BA",
+    "productId": "0x0218",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "back": 8,
+      "start": 9,
+      "kick1": 4,
+      "kick2": 5,
+      "cymbal": 11,
+      "tom": 10
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Harmonix Drum Kit for Xbox 360)",
+    "friendlyName": "XBOX 360 Wired RB1 Drumkit",
+    "vendorId": "0x1BAD",
+    "productId": "0x0003",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Drum Kit for Xbox 360 (Controller)",
+    "friendlyName": "XBOX 360 Wired RB1 Drumkit V2",
+    "vendorId": "0x1BAD",
+    "productId": "0x0003",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Mad Catz Portable Drum Kit)",
+    "friendlyName": "XBOX 360 Wired RB Mad Catz Portable Drumkit",
+    "vendorId": "0x0738",
+    "productId": "0x9871",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32767,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Drum Rocker)",
+    "friendlyName": "XBOX 360 ION Drum Rocker",
+    "vendorId": "0x1BAD",
+    "productId": "0x0130",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32556,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "back": 6,
+      "start": 7,
+      "kick1": 4,
+      "kick2": 8,
+      "cymbal": 5,
+      "tom": 9
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Drum Controller for Nintendo Wii",
+    "friendlyName": "Wii RB1 Drums",
+    "vendorId": "0x1BAD",
+    "productId": "0x0005",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "back": 8,
+      "start": 9,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Drum Controller for Nintendo Wii",
+    "friendlyName": "Wii RB2/3 Pro Drumkit",
+    "vendorId": "0x1BAD",
+    "productId": "0x3110",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "back": 8,
+      "start": 9,
+      "kick1": 4,
+      "kick2": 5,
+      "cymbal": 11,
+      "tom": 10
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Drums ",
+    "friendlyName": "Logitech Drums PS3",
+    "vendorId": "0x12BA",
+    "productId": "0x0120",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 5,
+      "back": 2,
+      "start": 9,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Ion Audio Drum Rocker for Playstation(R)3",
+    "friendlyName": "PS3 Ion Drum Rocker",
+    "vendorId": "0x12BA",
+    "productId": "0x0210",
+    "magicButton": 5,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": 1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "back": 8,
+      "start": 9,
+      "kick1": 4,
+      "kick2": 5,
+      "cymbal": 11,
+      "tom": 10
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero4 for PlayStation (R) 3",
+    "friendlyName": "PS3 wireless GHWT Drums V2(GH4)",
+    "vendorId": "0x12BA",
+    "productId": "0x0120",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 5,
+      "back": 8,
+      "start": 9,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero5 for PlayStation (R) 3",
+    "friendlyName": "PS3 GH WOR Drums",
+    "vendorId": "0x12BA",
+    "productId": "0x0120",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 0,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 5,
+      "back": 8,
+      "start": 9,
+      "kick1": 4
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Xbox 360 Wireless Receiver for Windows)",
+    "friendlyName": "Xbox 360 Wireless Generic Guitar (O)",
+    "vendorId": "0x045E",
+    "productId": "0x0719",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "slider": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (XBOX 360 For Windows)",
+    "friendlyName": "Xbox 360 Wireless Generic Guitar (U)",
+    "vendorId": "0x045E",
+    "productId": "0x0291",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "slider": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (GH5 Wired Guitar)",
+    "friendlyName": "XBOX 360 GH5 Wired Guitar",
+    "vendorId": "0x1430",
+    "productId": "0x0715",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "slider": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "GH6 Wired Air Guitar (Controller)",
+    "friendlyName": "XBOX 360 GH6 Wired Air Guitar",
+    "vendorId": "0x1430",
+    "productId": "0x0716",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "slider": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Guitar Hero X-plorer  )",
+    "friendlyName": "XBOX 360 Wired GH2 Xplorer Guitar",
+    "vendorId": "0x1430",
+    "productId": "0x4748",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 2,
+        "max": 44671,
+        "min": 17663
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Guitar for PlayStation\uFFFD3",
+    "friendlyName": "PS3 Wireless Rockband 2 Guitar (strat)",
+    "vendorId": "0x12BA",
+    "productId": "0x0200",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 4,
+      "back": 8,
+      "start": 9,
+      "yGyro": 5
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero X-plorer   (Controller)",
+    "friendlyName": "XBOX 360 Wired GH2 Xplorer Guitar V2",
+    "vendorId": "0x1430",
+    "productId": "0x4748",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 2,
+        "max": 44671,
+        "min": 17663
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero for PC/MAC",
+    "friendlyName": "PC/MAC Guitar Hero WT Guitar",
+    "vendorId": "0x1430",
+    "productId": "0x474C",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 5,
+        "max": 65014,
+        "min": 8191
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero5 for PlayStation (R) 3",
+    "friendlyName": "PS3 Wireless GH5 Guitar",
+    "vendorId": "0x12BA",
+    "productId": "0x0100",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 5,
+        "max": 65535,
+        "min": 12287
+      },
+      "xGyro": {
+        "axisNum": 5,
+        "max": 65535,
+        "min": 5375
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "PS TO PC CONVERTOR",
+    "friendlyName": "PS2 Guitar (GH2)",
+    "vendorId": "0x19FA",
+    "productId": "0x8D01",
+    "magicButton": 1006,
+    "magicData": 27000,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "back": 9,
+      "start": 8,
+      "yGyro": 4
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 1,
+        "max": 25343,
+        "min": 0
+      }
+    },
+    "povs": {
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 31500
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 22500
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "PS2PS3 Kingmaker",
+    "friendlyName": "PS2/PS3 Kingmaker Guitar",
+    "vendorId": "0x1BAD",
+    "productId": "0x0004",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 4,
+      "back": 8,
+      "start": 9,
+      "xGyro": 5
+    },
+    "axes": {},
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Guitar Controller for Nintendo Wii",
+    "friendlyName": "Wii RB1 Guitar",
+    "vendorId": "0x1BAD",
+    "productId": "0x0004",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 4,
+      "back": 8,
+      "start": 9,
+      "xGyro": 5
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 3327
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Harmonix Guitar for Xbox 360 (Controller)",
+    "friendlyName": "XBOX 360 RB1 Guitar",
+    "vendorId": "0x1BAD",
+    "productId": "0x0002",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 4,
+      "back": 6,
+      "start": 7,
+      "slider": 8
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 3,
+        "max": 65535,
+        "min": 0
+      },
+      "xGyro": {
+        "axisNum": 4,
+        "max": 32766,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 4,
+        "max": 32766,
+        "min": 0
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "USB Joystick ",
+    "friendlyName": "PS2 GHWT Guitar Radioshack USB Adaptor",
+    "vendorId": "0x0E8F",
+    "productId": "0x0003",
+    "magicButton": 6,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "back": 8,
+      "start": 9,
+      "yGyro": 4
+    },
+    "axes": {
+      "strumUp": {
+        "axisNum": 1,
+        "max": 32511,
+        "min": 0
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 32511
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero3 for PlayStation (R) 3",
+    "friendlyName": "PS3 Guitar Hero 3 Guitar",
+    "vendorId": "0x12BA",
+    "productId": "0x0100",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 33548
+      },
+      "yGyro": {
+        "axisNum": 2,
+        "max": 40569,
+        "min": 33288
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Dual USB Vibration Joystick",
+    "friendlyName": "PS3 GH2 Guitar DVJ Adaptor",
+    "vendorId": "0x12BD",
+    "productId": "0xE002",
+    "magicButton": 15,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "back": 8,
+      "start": 9,
+      "yGyro": 4
+    },
+    "axes": {
+      "strumUp": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 32767
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 32767
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "Twin USB Network Gamepad",
+    "friendlyName": "PS3 GH2 Guitar Twin Adaptor",
+    "vendorId": "0x0810",
+    "productId": "0x0001",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "back": 8,
+      "start": 9,
+      "yGyro": 4
+    },
+    "axes": {
+      "strumUp": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 32767
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 32767
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "Guitar",
+    "friendlyName": "Logitech Guitar PS3",
+    "vendorId": "0x12BA",
+    "productId": "0x0100",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9,
+      "xGyro": 8
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 5,
+        "max": 65014,
+        "min": 8447
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "GuitarHero for Playstation (R) 3",
+    "friendlyName": "PS3 GH WOR Drums",
+    "vendorId": "0x12BA",
+    "productId": "0x0100",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero 2 PS2 Guitar w/ USB adapter ",
+    "friendlyName": "PS2 Guitar (GH2) Via USB Adaptor",
+    "vendorId": "0x0E8F",
+    "productId": "0x0003",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "left": 2,
+      "right": 3,
+      "back": 4,
+      "start": 9
+    },
+    "axes": {
+      "up": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      },
+      "down": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      },
+      "strumUp": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "Guitar Hero4 for PlayStation (R) 3",
+    "friendlyName": "PS3 Guitar Hero WT Guitar",
+    "vendorId": "0x12BA",
+    "productId": "0x0100",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      },
+      "slider": {
+        "axisNum": 5,
+        "max": 65014,
+        "min": 8191
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "USB Joystick ",
+    "friendlyName": "PS1 Generic Guitar",
+    "vendorId": "0x0E8F",
+    "productId": "0x0003",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "strumUp": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 32511
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 32511
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "4-osiowy 12-przyciskowy joystick z prze\uFFFD\uFFFDcznikiem ustawie\uFFFD",
+    "friendlyName": "PS2 GHWT Guitar Polish",
+    "vendorId": "0x0C12",
+    "productId": "0x0005",
+    "magicButton": 4,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 7,
+      "red": 1,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 2,
+      "back": 8,
+      "start": 9,
+      "xGyro": 6,
+      "yGyro": 6
+    },
+    "axes": {
+      "up": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      },
+      "down": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      },
+      "strumUp": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 0
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "GUITAR PRAISE",
+    "friendlyName": "Guitar Praise Guitar",
+    "vendorId": "0x0314",
+    "productId": "0x0830",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 2,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 7
+    },
+    "axes": {},
+    "povs": {
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Twin USB Joystick",
+    "friendlyName": "PS2 Hama 34383 Wireless Guitar",
+    "vendorId": "0x0810",
+    "productId": "0x0001",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "strumUp": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 32511
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 32511
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "PS3 Guitar",
+    "friendlyName": "PS3 Nyko Front Man",
+    "vendorId": "0x12BA",
+    "productId": "0x0200",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 4,
+      "back": 8,
+      "start": 9,
+      "xGyro": 5,
+      "yGyro": 5
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "PS3 Guitar",
+    "friendlyName": "PS3 Frontman Wireless Guitar",
+    "vendorId": "0x12BA",
+    "productId": "0x0100",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 0,
+      "blue": 3,
+      "orange": 4,
+      "back": 8,
+      "start": 9
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 32511,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Twin USB Vibration Gamepad",
+    "friendlyName": "PS2 Guitarmania II",
+    "vendorId": "0x0810",
+    "productId": "0x0001",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "yGyro": 4,
+      "green": 5,
+      "red": 1,
+      "yellow": 0,
+      "blue": 2,
+      "orange": 3,
+      "start": 9,
+      "whammy": 8
+    },
+    "axes": {
+      "strumUp": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 32511
+      },
+      "strumDown": {
+        "axisNum": 1,
+        "max": 65535,
+        "min": 32511
+      }
+    },
+    "povs": {},
+    "other": {}
+  },
+  {
+    "name": "Harmonix Guitar Controller for Nintendo Wii",
+    "friendlyName": "Wii Rock Band 2 Guitar",
+    "vendorId": "0x1BAD",
+    "productId": "0x3010",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 0,
+    "gyroCutoff": 99,
+    "type": 1,
+    "method": -1,
+    "buttons": {
+      "green": 1,
+      "red": 2,
+      "yellow": 3,
+      "blue": 0,
+      "orange": 4,
+      "back": 8,
+      "start": 9,
+      "yGyro": 5
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 65535,
+        "min": 0
+      },
+      "slider": {
+        "axisNum": 5,
+        "max": 58773,
+        "min": 6399
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (Xbox 360 Wireless Receiver for Windows)",
+    "friendlyName": "Xbox 360 Wireless Gamepad (O)",
+    "vendorId": "0x045E",
+    "productId": "0x02A1",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32129,
+    "gyroCutoff": 99,
+    "type": 2,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 5,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 127,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 2,
+        "max": 65407,
+        "min": 32767
+      },
+      "xGyro": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (XBOX 360 For Windows)",
+    "friendlyName": "Xbox 360 Wireless Gamepad (U)",
+    "vendorId": "0x045E",
+    "productId": "0x02A1",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32129,
+    "gyroCutoff": 99,
+    "type": 2,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 5,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 127,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 2,
+        "max": 65407,
+        "min": 32767
+      },
+      "xGyro": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "Controller (XBOX 360 For Windows)",
+    "friendlyName": "Xbox 360 Wired Gamepad",
+    "vendorId": "0x045E",
+    "productId": "0x028E",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32129,
+    "gyroCutoff": 99,
+    "type": 2,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 5,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 127,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 2,
+        "max": 65407,
+        "min": 32767
+      },
+      "xGyro": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  },
+  {
+    "name": "XBOX 360 For Windows (Controller)",
+    "friendlyName": "Xbox 360 Wired Gamepad",
+    "vendorId": "0x045E",
+    "productId": "0x028E",
+    "magicButton": -1,
+    "magicData": -1,
+    "xGyroCenter": 32129,
+    "gyroCutoff": 99,
+    "type": 2,
+    "method": -1,
+    "buttons": {
+      "green": 0,
+      "red": 1,
+      "yellow": 3,
+      "blue": 2,
+      "orange": 5,
+      "back": 6,
+      "start": 7,
+      "kick1": 4
+    },
+    "axes": {
+      "whammy": {
+        "axisNum": 2,
+        "max": 127,
+        "min": 32767
+      },
+      "slider": {
+        "axisNum": 2,
+        "max": 65407,
+        "min": 32767
+      },
+      "xGyro": {
+        "axisNum": 0,
+        "max": 65535,
+        "min": 0
+      },
+      "yGyro": {
+        "axisNum": 1,
+        "max": 0,
+        "min": 65535
+      }
+    },
+    "povs": {
+      "up": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "down": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      },
+      "left": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 27000
+      },
+      "right": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 9000
+      },
+      "strumUp": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 0
+      },
+      "strumDown": {
+        "hatNum": 0,
+        "neutral": 4294967295,
+        "active": 18000
+      }
+    },
+    "other": {}
+  }
+]
