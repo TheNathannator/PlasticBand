@@ -55,11 +55,11 @@ Tilt and Auto-Calibration:
 - Tilt is duplicated across 3 bytes, 2 of which are used for auto-calibration sensors when enabled. When no sensors are enabled, all 3 of the inputs listed below are tilt.
 
 - Microphone: `reserved[0]` (byte offset 12)
-  - When enabled, neutral at `0x7F`, and decreases when sound is picked up.
+    - When enabled, neutral at `0x7F`, and decreases when sound is picked up.
 - Light sensor: `reserved[1]` (byte offset 13)
-  - When enabled, neutral at `0x00`, and increases when light is detected.
+    - When enabled, neutral at `0x00`, and increases when light is detected.
 - Tilt: `reserved[2]` (byte offset 14)
-  - `0x7F` when tilted, `0x40` when not tilted. (TODO: needs verification) 
+    - `0x7F` when tilted, `0x40` when not tilted. (TODO: needs verification)
 
 Pedal port:
 

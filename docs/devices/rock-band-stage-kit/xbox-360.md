@@ -23,23 +23,23 @@ Be aware that although XInput exposes the motor values as a 16-bit unsigned inte
 
 The following table lists each available command ID, along with what they do and what parameter they take, if any.
 
-| Command ID | Description          | Parameter
-| :--------- | :----------          | :--------
-| `0x01`     | Fog machine on       | None
-| `0x02`     | Fog machine off      | None
-|            |                      |
-| `0x03`     | Strobe light slow    | None
-| `0x04`     | Strobe light medium  | None
-| `0x05`     | Strobe light fast    | None
-| `0x06`     | Strobe light fastest | None
-| `0x07`     | Strobe light off     | None
-|            |                      |
-| `0x20`     | Set blue LEDs        | Bitmask for which of the 8 LEDs to set
-| `0x40`     | Set green LEDs       | Bitmask for which of the 8 LEDs to set
-| `0x60`     | Set yellow LEDs      | Bitmask for which of the 8 LEDs to set
-| `0x80`     | Set red LEDs         | Bitmask for which of the 8 LEDs to set
-|            |                      |
-| `0xFF`     | Reset everything     | None
+| Command ID | Description          | Parameter |
+| :--------- | :----------          | :-------- |
+| `0x01`     | Fog machine on       | None |
+| `0x02`     | Fog machine off      | None |
+|            |                      | |
+| `0x03`     | Strobe light slow    | None |
+| `0x04`     | Strobe light medium  | None |
+| `0x05`     | Strobe light fast    | None |
+| `0x06`     | Strobe light fastest | None |
+| `0x07`     | Strobe light off     | None |
+|            |                      | |
+| `0x20`     | Set blue LEDs        | Bitmask for which of the 8 LEDs to set |
+| `0x40`     | Set green LEDs       | Bitmask for which of the 8 LEDs to set |
+| `0x60`     | Set yellow LEDs      | Bitmask for which of the 8 LEDs to set |
+| `0x80`     | Set red LEDs         | Bitmask for which of the 8 LEDs to set |
+|            |                      | |
+| `0xFF`     | Reset everything     | None |
 
 ### As A Struct
 

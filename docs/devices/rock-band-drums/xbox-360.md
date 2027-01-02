@@ -5,15 +5,15 @@
 - XInput type: Gamepad (1)
 - XInput subtype: Drumkit (8)
 - RB1 drumkit stick "hardware IDs":
-  - Vendor ID (left stick X): `0x0000`
-  - Product ID (left stick Y): `0x0000`
-  - Revision (right stick X): `0x0000`
-  - Note that *all* of the axis capabilities are zero on RB1 drumkits, not just the ones used for IDs.
-  - These are necessary for disambiguation between RB and GH kits; see the paragraph below for more details.
+    - Vendor ID (left stick X): `0x0000`
+    - Product ID (left stick Y): `0x0000`
+    - Revision (right stick X): `0x0000`
+    - Note that *all* of the axis capabilities are zero on RB1 drumkits, not just the ones used for IDs.
+    - These are necessary for disambiguation between RB and GH kits; see the paragraph below for more details.
 - ION Drum Rocker stick hardware IDs:
-  - Vendor ID (left stick X): `0x15E4`
-  - Product ID (left stick Y): `0x0130`
-  - Revision (right stick X): `0x0100`
+    - Vendor ID (left stick X): `0x15E4`
+    - Product ID (left stick Y): `0x0130`
+    - Revision (right stick X): `0x0100`
 
 Note that Rock Band and Guitar Hero drums share the same subtype, and can't be distinguished off of that alone, so alternative methods of detection are required:
 
@@ -73,8 +73,8 @@ Velocities:
   | Green  | Right stick Y | `0b_1BBB_BBBB_BBBB_BBBB` |
 
 - The range is inverted. This is done for compatibility with Rock Band 1 kits, which don't report velocity and thus would always report 0.
-  - For Red and Blue: `0x0000 (0)` for the hardest hit, and `0x7FFF (32767)` for the softest measurable hit. 
-  - For Yellow and Green: `0xFFFF (-1)` for the hardest hit, and `0x8000 (-32768)` for the softest measurable hit. 
+    - For Red and Blue: `0x0000 (0)` for the hardest hit, and `0x7FFF (32767)` for the softest measurable hit.
+    - For Yellow and Green: `0xFFFF (-1)` for the hardest hit, and `0x8000 (-32768)` for the softest measurable hit.
 - The differences between the colors suggest that they just wanted to invert the Y axis which is a thing commonly done with joysticks on gamepads.
 - If you hit both the pad and cymbal of the same color simultaneously, the pads velocity will be in its respective velocity byte, but the cymbals velocity will be placed into the red velocity byte.
   In this scenario you end up with a velocity in the red velocity byte but the red button bit won't be set.

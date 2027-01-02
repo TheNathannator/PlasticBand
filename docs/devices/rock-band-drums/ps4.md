@@ -3,14 +3,14 @@
 ## Device Info
 
 - Vendor/product ID:
-  - MadCatz: `0738:8262`
-  - PDP: `0E6F:0174`
+    - MadCatz: `0738:8262`
+    - PDP: `0E6F:0174`
 - Revision:
-  - MadCatz:
-  - PDP:
+    - MadCatz:
+    - PDP:
 - Device name:
-  - MadCatz:
-  - PDP:
+    - MadCatz:
+    - PDP:
 
 ## Input Info
 

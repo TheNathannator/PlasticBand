@@ -3,26 +3,26 @@
 ## Device Info
 
 - Vendor/product ID:
-  - PS3 guitars: `12BA:0100`
-  - World Tour PC guitar: `1430:474C`
+    - PS3 guitars: `12BA:0100`
+    - World Tour PC guitar: `1430:474C`
 - Revision:
-  - Les Paul: `0x0108`
-  - World Tour (PS3): `0x0108`
-  - World Tour (PC):
-  - GH5: `0x0005`
-  - WoR: `0x0108`
+    - Les Paul: `0x0108`
+    - World Tour (PS3): `0x0108`
+    - World Tour (PC):
+    - GH5: `0x0005`
+    - WoR: `0x0108`
 - Manufacturer string:
-  - Les Paul: `Licensed by Sony Computer Entertainment`
-  - World Tour (PS3): `Licensed by Sony Computer Entertainment`
-  - World Tour (PC):
-  - GH5: `Licensed by Sony Computer Entertainment`
-  - WoR: `GuitarHero for Playstation (R) 3`
+    - Les Paul: `Licensed by Sony Computer Entertainment`
+    - World Tour (PS3): `Licensed by Sony Computer Entertainment`
+    - World Tour (PC):
+    - GH5: `Licensed by Sony Computer Entertainment`
+    - WoR: `GuitarHero for Playstation (R) 3`
 - Device name:
-  - Les Paul: `Guitar Hero3 for PlayStation (R) 3`
-  - World Tour (PS3): `Guitar Hero4 for PlayStation (R) 3`
-  - World Tour (PC): `Guitar Hero for PC/MAC`
-  - GH5: `Guitar Hero5 for PlayStation (R) 3`
-  - WoR: `GuitarHero for Playstation (R) 3`
+    - Les Paul: `Guitar Hero3 for PlayStation (R) 3`
+    - World Tour (PS3): `Guitar Hero4 for PlayStation (R) 3`
+    - World Tour (PC): `Guitar Hero for PC/MAC`
+    - GH5: `Guitar Hero5 for PlayStation (R) 3`
+    - WoR: `GuitarHero for Playstation (R) 3`
 - PS3 flags: `supportsMotionSensors`, `supportsLed` (`0x06`)
 
 ## Input Info
@@ -53,26 +53,30 @@ Accelerometers:
 
 - These guitars feature a full 3-axis accelerometer which outputs values relative to gravity. The axis names used here match the fields that they're placed on compared to the normal PS3 controller report.
 - X axis (used for standard tilt): Accelerometer X
-  - Below `0x200` when the guitar is pointed up, above when the guitar is pointed down.
+    - Below `0x200` when the guitar is pointed up, above when the guitar is pointed down.
 - Y axis: Accelerometer Y
-  - Above `0x200` when the guitar is face down, below when the guitar is face up.
+    - Above `0x200` when the guitar is face down, below when the guitar is face up.
 - Z axis: Accelerometer Z
-  - Above `0x200` when the guitar is pointed right, below when the guitar is pointed left.
+    - Above `0x200` when the guitar is pointed right, below when the guitar is pointed left.
 - Values and ranges may vary. All values listed are nominal, for proper handling calibration will need to be provided.
 - X, Y and Z are limited to a range of `0x180`-`0x280`
 
 Some LP accelerometer quirks:
+
 - When reaching its minimum, X will snap to the minimum.
 - When reaching its maximum, X will snap to the maximum.
 
 Some World Tour accelerometer quirks:
+
 - When reaching its minimum, X will snap to the minimum. After a certain point beyond that, it will somewhat jitter between max and min.
 
 Some WoR specific quirks:
+
 - Z axis is always 512
 - Y axis is just X + 128 if X < 512, otherwise its X - 128
 
 Some GH5 specific quirks:
+
 - Z axis is always 512
 - Y axis is normally 384, but if the guitar is pointed directly up or down it jumps to 512
 Touch/slider bar: Right stick Y

@@ -8,12 +8,12 @@ See the [MS-XUSBI open specification](https://learn.microsoft.com/en-us/openspec
 
 - XInput type: Name (Number)
 - XInput subtype: Name (Number)
-  - If the subtype is not part of standard XInput subtypes, instead use "Number, not part of XInput standards" (replace `Number` with the subtype number).
+    - If the subtype is not part of standard XInput subtypes, instead use "Number, not part of XInput standards" (replace `Number` with the subtype number).
 - Stick hardware IDs:
-  - Some controllers report additional hardware IDs through the stick capabilities.
-  - Vendor ID (left stick X): `<Hex value>`
-  - Product ID (left stick Y): `<Hex value>`
-  - Revision (right stick X): `<Hex value>`
+    - Some controllers report additional hardware IDs through the stick capabilities.
+    - Vendor ID (left stick X): `<Hex value>`
+    - Product ID (left stick Y): `<Hex value>`
+    - Revision (right stick X): `<Hex value>`
 
 XInput type and subtype may be retrieved through the `XInputGetCapabilities` function of XInput.
 

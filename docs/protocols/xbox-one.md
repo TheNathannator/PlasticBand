@@ -59,11 +59,11 @@ This driver does not support the Xbox One receiver, and does not support Xbox On
 Linux natively supports wired Xbox One gamepads through the built-in xpad driver. For wireless controllers, and other controller types, there are alternatives:
 
 - [xone](https://github.com/medusalix/xone)
-  - Primary source for protocol info, and supports guitars and drumkits, among many other peripheral types.
-  - Note that this repository is not actively maintained; [a more upkept fork may be found here](https://github.com/dlundqvist/xone).
+    - Primary source for protocol info, and supports guitars and drumkits, among many other peripheral types.
+    - Note that this repository is not actively maintained; [a more upkept fork may be found here](https://github.com/dlundqvist/xone).
 - [xboxdrv](https://gitlab.com/xboxdrv/xboxdrv)
 - a modified [xpad](https://github.com/paroj/xpad)
-  - Supports the Guitar Hero Live guitar.
+    - Supports the Guitar Hero Live guitar.
 - [xpadneo](https://github.com/atar-axis/xpadneo)
 
 These drivers generally just register everything as standard `js`/`evdev` devices, and don't expose any raw data from the controller. This generally works fine, though it creates some platform-specific complications if you rely on the raw data to specially support controllers or provide built-in mappings.

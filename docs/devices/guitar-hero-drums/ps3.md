@@ -4,16 +4,16 @@
 
 - Vendor/product ID: `12BA:0120`
 - Revision:
-  - World Tour: `0x0108`
-  - GH5/Band Hero/WoR: `0x0005`
+    - World Tour: `0x0108`
+    - GH5/Band Hero/WoR: `0x0005`
 - Manufacturer string:
-  - World Tour: `Licensed by Sony Computer Entertainment` or `RedOctane MIDI Drum`
-  - GH5/Band Hero/WoR: `RedOctane MIDI Drum`
+    - World Tour: `Licensed by Sony Computer Entertainment` or `RedOctane MIDI Drum`
+    - GH5/Band Hero/WoR: `RedOctane MIDI Drum`
 - Device name:
-  - The Phase Shift device list has like 3 different names for these lol
-  - `GuitarHero for Playstation (R) 3`
-  - World Tour: `Guitar Hero4 for PlayStation (R) 3`
-  - GH5/Band Hero/WoR: `Guitar Hero5 for PlayStation (R) 3`
+    - The Phase Shift device list has like 3 different names for these lol
+    - `GuitarHero for Playstation (R) 3`
+    - World Tour: `Guitar Hero4 for PlayStation (R) 3`
+    - GH5/Band Hero/WoR: `Guitar Hero5 for PlayStation (R) 3`
 - PS3 flags: `supportsPressure`, `supportsMotionSensors`, `supportsLed` (`0x07`)
 
 ## Input Info
@@ -56,7 +56,6 @@ The Hi-Hat pedal sends MIDI data here alongside its Kick input, which is how you
 | 0             | Right Stick X | 5           |
 | 1             | Accel X       | 19          |
 | 2             | Accel Y       | 23          |
-
 
 An example packet for the Hi-Hat pedal would look like the following:
 `99 64 1C`: Note on (channel 10, note 100, velocity 28)

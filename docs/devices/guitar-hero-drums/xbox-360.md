@@ -5,9 +5,9 @@
 - XInput type: Gamepad (1)
 - XInput subtype: Drumkit (8)
 - Band Hero Drum stick hardware IDs:
-  - Vendor ID (left stick X): `0x1430`
-  - Product ID (left stick Y): `0x0805`
-  - Revision (right stick X): `0x0001`
+    - Vendor ID (left stick X): `0x1430`
+    - Product ID (left stick Y): `0x0805`
+    - Revision (right stick X): `0x0001`
 
 Note that Guitar Hero and Rock Band drums share the same subtype, and can't be distinguished off of that alone, so alternative methods of detection are required:
 
@@ -99,4 +99,4 @@ struct XInputFiveLaneDrumsGamepad
 
 - https://github.com/raphaelgoulart/360GHDrums2Midi
 - https://github.com/mcclymont/ps360prodrummer
-  - Note: This program uses HID to interact with the drumkit instead of XInput. Xbox 360 devices via HID have different layouts compared to XInput, and the inputs behave differently. While you can compare byte offsets and figure out what's equivalent to what, the actual values do not work the same (sticks are centered at `0x8000` instead of 0, triggers are mashed into one value, d-pad uses states instead of flags).
+    - Note: This program uses HID to interact with the drumkit instead of XInput. Xbox 360 devices via HID have different layouts compared to XInput, and the inputs behave differently. While you can compare byte offsets and figure out what's equivalent to what, the actual values do not work the same (sticks are centered at `0x8000` instead of 0, triggers are mashed into one value, d-pad uses states instead of flags).

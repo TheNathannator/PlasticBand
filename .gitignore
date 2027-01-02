@@ -4,7 +4,8 @@ _[Ii]gnored/
 
 # Configuration/cache directories
 .vs/
-.vscode/
+.vscode/*
+!.vscode/settings.json
 .idea/
 .obsidian/
 

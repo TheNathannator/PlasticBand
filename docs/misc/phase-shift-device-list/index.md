@@ -34,9 +34,9 @@ TODO MkDocs is messing up bullet point nesting
 - `<NAME>`: The device name as reported by DirectInput.
 - `<FNAME>`: A friendly name for this device.
 - `<TYPE>`: The type of controller to map this device as:
-  - `0`: Drumkit
-  - `1`: Guitar
-  - `2`: Gamepad
+    - `0`: Drumkit
+    - `1`: Guitar
+    - `2`: Gamepad
 - `<METHOD>`: Unknown; only used value is simply `1`.
 - `<VID>`: The device's vendor ID, as a base 10 integer.
 - `<PID>`: The device's product ID, as a base 10 integer.
@@ -45,14 +45,14 @@ TODO MkDocs is messing up bullet point nesting
 - `<XROTCEN>`: The center of the X tilt axis.
 - `<GYROCUTOFF>`: Unsure; probably a deadzone for tilt values?
 - `<BUTTONS>`: The input mappings for this device.
-  - Mappings are keyed by node name, and the values of these nodes is formatted as `byteOffset,max,min` (e.g. `54,128,0`).
-  - `byteOffset` is the byte offset into the `DIJOYSTATE/DIJOYSTATE2` structure.
-    - Byte offsets 0-31 and >=176 are 4-byte integer axes.
-    - Byte offsets 32-47 are 4-byte PoV hats.
-    - Byte offsets 48-176 are 1-byte buttons (released = 0, pressed = 255).
-  - For buttons, `min` is `0` and `max` is `128`.
-  - For axes, `min` and `max` are the min/max of the axis range.
-  - For hats, `min` is the resting point of the hat, and `max` is the PoV position this mapping targets.
+    - Mappings are keyed by node name, and the values of these nodes is formatted as `byteOffset,max,min` (e.g. `54,128,0`).
+    - `byteOffset` is the byte offset into the `DIJOYSTATE/DIJOYSTATE2` structure.
+        - Byte offsets 0-31 and >=176 are 4-byte integer axes.
+        - Byte offsets 32-47 are 4-byte PoV hats.
+        - Byte offsets 48-176 are 1-byte buttons (released = 0, pressed = 255).
+    - For buttons, `min` is `0` and `max` is `128`.
+    - For axes, `min` and `max` are the min/max of the axis range.
+    - For hats, `min` is the resting point of the hat, and `max` is the PoV position this mapping targets.
 
 ```xml
 <DEVICE>

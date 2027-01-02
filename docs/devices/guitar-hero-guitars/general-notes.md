@@ -1,13 +1,5 @@
 # General Notes for Guitar Hero Guitars
 
-## Table of Contents
-
-- [Touch/Slider Bar](#touchslider-bar)
-  - [World Tour](#world-tour)
-  - [Guitar Hero 5](#guitar-hero-5)
-    - [Other Notes](#other-notes)
-  - [WT and GH5 Side-By-Side](#wt-and-gh5-side-by-side)
-
 ## Touch/Slider Bar
 
 The slider bar is a little complicated. Rather than being a bitmask, it uses several discrete numbers for its various states.

@@ -5,13 +5,13 @@
 - XInput type: Gamepad (1)
 - XInput subtype: 23, not part of XInput standards
 - Wireless stick hardware IDs:
-  - Vendor ID (left stick X): `0x1430`
-  - Product ID (left stick Y): `0x1705`
-  - Revision (right stick X): `0x0001`
+    - Vendor ID (left stick X): `0x1430`
+    - Product ID (left stick Y): `0x1705`
+    - Revision (right stick X): `0x0001`
 - Kiosk stick hardware IDs:
-  - Vendor ID (left stick X): `0x1430`
-  - Product ID (left stick Y): `0x1715`
-  - Revision (right stick X): `0x0001`
+    - Vendor ID (left stick X): `0x1430`
+    - Product ID (left stick Y): `0x1715`
+    - Revision (right stick X): `0x0001`
 
 ## Input Info
 
@@ -40,8 +40,8 @@ Tables:
   | Blue    | X + Right trigger `0b_xxxx_x1xx` |
 
 - Scratching:
-  - Positive is clockwise, negative is counter-clockwise.
-  - Only uses a tiny range (within -64 to +64), presumably so as to not register on the Xbox 360 menus.
+    - Positive is clockwise, negative is counter-clockwise.
+    - Only uses a tiny range (within -64 to +64), presumably so as to not register on the Xbox 360 menus.
 
 Euphoria button: Y button
 

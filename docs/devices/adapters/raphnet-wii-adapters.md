@@ -3,15 +3,15 @@
 ## Device Info
 
 - Vendor/product ID:
-  - `289B:0028` - 1-player WUSBMote v2.0
-  - `289B:0029` - 2-player WUSBMote v2.0
-  - `289B:002A` - 1-player WUSBMote v2.0 (mouse mode)
-  - `289B:002B` - 1-player WUSBMote v2.1
-  - `289B:002C` - 2-player WUSBMote v2.1
-  - `289B:0080` - 1-player WUSBMote v2.2
-  - `289B:0081` - 2-player WUSBMote v2.2
-  - `289B:0082` - WUSBMote v2.2 (mouse mode)
-  - `289B:0083` - WUSBMote v2.2 (tablet mode)
+    - `289B:0028` - 1-player WUSBMote v2.0
+    - `289B:0029` - 2-player WUSBMote v2.0
+    - `289B:002A` - 1-player WUSBMote v2.0 (mouse mode)
+    - `289B:002B` - 1-player WUSBMote v2.1
+    - `289B:002C` - 2-player WUSBMote v2.1
+    - `289B:0080` - 1-player WUSBMote v2.2
+    - `289B:0081` - 2-player WUSBMote v2.2
+    - `289B:0082` - WUSBMote v2.2 (mouse mode)
+    - `289B:0083` - WUSBMote v2.2 (tablet mode)
 - Revision: `0x0220`
 - Device name: `1-player WUSBMote v2.2`
 - Manufacturer name: `raphnet technologies`
@@ -22,7 +22,7 @@ The Raphnet adapter supports multiple devices under a shared report format.
 
 Some notes:
 
-- Axis values range from 0 to 32000. 0 is left/up, 32000 is right/down. 
+- Axis values range from 0 to 32000. 0 is left/up, 32000 is right/down.
 - If D-pad to Axis is enabled in the Raphnet adapter manager, then the D-pad values are mapped to the left joystick.
 
 ### Classic Controller
@@ -124,11 +124,13 @@ These feature reports are used for configuring the raphnet, and for reading info
 To retrieve information, you must send a Request Data packet, and then constantly poll for a response until you get one.
 
 ### Commands
+
 ```cpp
 enum RaphnetCommands {
     GetControllerType = 0x06, // Get the type of controller that is connected
 };
 ```
+
 ### Raphnet Controller Types
 
 ```cpp
@@ -155,7 +157,7 @@ struct RaphnetExchangeRequestReport
 {
     uint8_t reportId = 0x00;
 
-    RaphnetCommands command; 
+    RaphnetCommands command;
     uint8_t channel; // used for devices with multiple ports, 0 for devices with a single port
 } __attribute__((packed)); // 2/3 bytes
 ```
@@ -169,7 +171,7 @@ struct RaphnetControllerTypeResponseReport
 {
     uint8_t reportId = 0x00;
 
-    RaphnetCommands command; 
+    RaphnetCommands command;
     uint8_t channel;
     RaphnetControllerType type;
     uint8_t padding[29];

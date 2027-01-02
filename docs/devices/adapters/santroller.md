@@ -4,34 +4,17 @@ Santroller devices are devices programmed using the the [Santroller Configuratio
 
 **NOTE:** The Santroller firmware is still in active development, and some things have yet to be finalized. Details such as report formats and LED output reports are subject to change. Supporting many different consoles is a rather finnicky process, and unexpected side-effects can occur that necessitate a change in format.
 
-## Table of Contents
-
-- [Device Info](#device-info)
-  - [Device Types](#device-types)
-- [Input Information](#input-information)
-- [Output Report Info](#output-report-info)
-  - [XInput Mode](#xinput-mode)
-  - [HID Mode](#hid-mode)
-    - [Alternate Reports](#alternate-reports)
-  - [Commands](#commands)
-    - [General](#general)
-    - [5-Fret Guitars](#5-fret-guitars)
-    - [6-Fret Guitars](#6-fret-guitars)
-    - [Rock Band Drums](#rock-band-drums)
-    - [Guitar Hero Drums](#guitar-hero-drums)
-    - [Turntable](#turntable)
-
 ## Device Info
 
 HID mode uses standard HID/USB device information for identification:
 
 - Vendor/product ID:
-  - USB: `1209:2882`
-  - Bluetooth: `1209:2885`
+    - USB: `1209:2882`
+    - Bluetooth: `1209:2885`
 - Device name: `Santroller`
 - Manufacturer name: `sanjay900`
 - Revision:
-  - This value encodes the device type into the highest byte (`0xXX00`). See the [Device Types](#device-types) table below for more info.
+    - This value encodes the device type into the highest byte (`0xXX00`). See the [Device Types](#device-types) table below for more info.
 
 XInput mode encodes some of the information above into the standard XInput capabilities:
 
@@ -125,7 +108,7 @@ struct SantrollerHidCommandEx
     uint8_t reportId = 0x01;
 
     uint8_t outputType = 0x5B;
-  
+
     StageKitStrobe stageKitStrobe : 7;
     bool stageKitFog : 1;
 
@@ -133,10 +116,10 @@ struct SantrollerHidCommandEx
     uint8_t stageKitGreen;
     uint8_t stageKitYellow;
     uint8_t stageKitRed;
-  
+
     uint8_t multiplier;
     uint8_t starPowerState;
-  
+
     bool starPowerActive : 1;
     bool soloActive : 1;
     bool noteMiss : 1;
@@ -152,15 +135,15 @@ This command is necessary for Bluetooth connections, where sending an output rep
 
 In addition to the commands supported by the stage kit, the following general commands are supported:
 
-| Command ID    | Description              | Parameter
-| :---------    | :----------              | :--------
-| `0x08`        | Star Power gauge fill    | Fill amount: 0 = empty, 255 = full
-| `0x09`        | Star Power active        | 1 to enable, 0 to disable
-| `0x0A`        | Multiplier number        | The current multiplier number (1-255, 0 to disable)
-| `0x0B`        | Solo section             | 1 to enable, 0 to disable
-| `0x0C`        | Note miss                | 1 to enable, 0 to disable
-|               |                          |
-| `0x90`-`0xBF` | Device-specific commands |
+| Command ID    | Description              | Parameter |
+| :---------    | :----------              | :-------- |
+| `0x08`        | Star Power gauge fill    | Fill amount: 0 = empty, 255 = full |
+| `0x09`        | Star Power active        | 1 to enable, 0 to disable |
+| `0x0A`        | Multiplier number        | The current multiplier number (1-255, 0 to disable) |
+| `0x0B`        | Solo section             | 1 to enable, 0 to disable |
+| `0x0C`        | Note miss                | 1 to enable, 0 to disable |
+|               |                          | |
+| `0x90`-`0xBF` | Device-specific commands | |
 
 Some notes:
 

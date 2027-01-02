@@ -6,23 +6,23 @@ PS3:
 
 - Vendor/product ID: `12BA:0200`
 - Revision:
-  - RB1: `0x0313`
-  - RB2: 
-  - RB3:
+    - RB1: `0x0313`
+    - RB2:
+    - RB3:
 - Device name: `Harmonix Guitar for PlayStation®3`
 - PS3 flags:
-  - RB1: none (`0x00`)
-  - RB2: `supportsMotionSensors`, `supportsLed` (`0x06`)
+    - RB1: none (`0x00`)
+    - RB2: `supportsMotionSensors`, `supportsLed` (`0x06`)
 
 Wii:
 
 - Vendor/product ID:
-  - RB1: `1BAD:0004`
-  - RB2 and later: `1BAD:3010`
+    - RB1: `1BAD:0004`
+    - RB2 and later: `1BAD:3010`
 - Revision:
-  - RB1: `0x0100`
-  - RB2: `0x0200`
-  - RB3:
+    - RB1: `0x0100`
+    - RB2: `0x0200`
+    - RB3:
 - Device name: `Harmonix Guitar Controller for Nintendo Wii`
 
 ## Input Info

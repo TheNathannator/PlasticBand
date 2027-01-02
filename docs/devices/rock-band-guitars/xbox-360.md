@@ -66,10 +66,10 @@ Auto-calibration sensors: Left Stick X
 
 - Only one sensor is ever active at a time, and they both use this axis to report their state.
 - Microphone:
-  - Ranges from `0x0000` (no noise) to `0x7FFF` (roughly, doesn't actually reach this but it's so close it might as well).
-  - Has a limited frequency response range: it starts barely picking up at around 3640 Hz, starts maxing out at around 4350 hz, and starts dropping off at around 11400 Hz. Rock Band uses a tone at around B7 (3951 Hz).
+    - Ranges from `0x0000` (no noise) to `0x7FFF` (roughly, doesn't actually reach this but it's so close it might as well).
+    - Has a limited frequency response range: it starts barely picking up at around 3640 Hz, starts maxing out at around 4350 hz, and starts dropping off at around 11400 Hz. Rock Band uses a tone at around B7 (3951 Hz).
 - Light sensor:
-  - Ranges from `0x7FFF` (no light) to `0x0000`.
+    - Ranges from `0x7FFF` (no light) to `0x0000`.
 
 ### As A Struct
 

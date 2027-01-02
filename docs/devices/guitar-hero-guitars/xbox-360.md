@@ -5,18 +5,18 @@
 - XInput type: Gamepad (1)
 - XInput subtype: Guitar Alternate (7)
 - World Tour **kiosk (only!)** stick hardware IDs:
-  - Vendor ID (left stick X): `0x1430`
-  - Product ID (left stick Y): `0x4734`
-  - Revision (right stick X): `0x3122`
+    - Vendor ID (left stick X): `0x1430`
+    - Product ID (left stick Y): `0x4734`
+    - Revision (right stick X): `0x3122`
 - Guitar Hero 5 wireless/kiosk stick hardware IDs:
-  - Vendor ID (left stick X): `0x1430`
-  - Product ID (left stick Y): `0x0705`
-  - Revision (right stick X): `0x0001`
+    - Vendor ID (left stick X): `0x1430`
+    - Product ID (left stick Y): `0x0705`
+    - Revision (right stick X): `0x0001`
 - Warriors of Rock kiosk stick hardware IDs:
-  - Vendor ID (left stick X): `0x1430`
-  - Product ID (left stick Y): `0x0706`
-  - Revision (right stick X): `0x0001`
-  - Probably the same on wireless, but not confirmed yet.
+    - Vendor ID (left stick X): `0x1430`
+    - Product ID (left stick Y): `0x0706`
+    - Revision (right stick X): `0x0001`
+    - Probably the same on wireless, but not confirmed yet.
 
 ## Input Info
 
@@ -44,11 +44,11 @@ Accelerometers:
 
 - These guitars feature a full 3-axis accelerometer which output values relative to gravity. The axis names used here are based on the equivalent axes on the PS3 guitars.
 - X axis (used for standard tilt): Right stick Y
-  - Positive when the guitar is pointed up, negative when the guitar is pointed down.
+    - Positive when the guitar is pointed up, negative when the guitar is pointed down.
 - Y axis: Left trigger (centered at `0x80`, not accounting for miscalibrations)
-  - Above `0x80` when the guitar is face down, below when the guitar is face up.
+    - Above `0x80` when the guitar is face down, below when the guitar is face up.
 - Z axis: Right trigger (centered at `0x80`, not accounting for miscalibrations)
-  - Above `0x80` when the guitar is pointed right, below when the guitar is pointed left.
+    - Above `0x80` when the guitar is pointed right, below when the guitar is pointed left.
 - Values and ranges may vary. On some guitars (notably the Les Paul) the accelerometer is miscalibrated and maxes out for a significant portion of the range, with no way to fix or calibrate for it.
 
 Touch/slider bar: Left stick X

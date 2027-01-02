@@ -37,8 +37,8 @@ Tables:
 - The accelerometer Y axis is still neutral at `0x0200` in addition to the bitmask used by the platter buttons.
 
 - Scratching:
-  - Positive is clockwise, negative is counter-clockwise.
-  - The full range is used here, unlike Xbox 360 turntables.
+    - Positive is clockwise, negative is counter-clockwise.
+    - The full range is used here, unlike Xbox 360 turntables.
 
 Euphoria button: Δ button
 

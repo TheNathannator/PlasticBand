@@ -5,15 +5,15 @@
 PS3:
 
 - Mustang:
-  - Vendor/product ID: `12BA:2430`
-  - Revision: `0x0000`
-  - Device name: `Harmonix RB3 Mustang Guitar for PlayStation®3`
-  - PS3 flags: `supportsMotionSensors`, `supportsLed` (`0x06`)
+    - Vendor/product ID: `12BA:2430`
+    - Revision: `0x0000`
+    - Device name: `Harmonix RB3 Mustang Guitar for PlayStation®3`
+    - PS3 flags: `supportsMotionSensors`, `supportsLed` (`0x06`)
 
 Wii:
 
 - Vendor/product ID:
-  - Mustang: `1BAD:3430`
+    - Mustang: `1BAD:3430`
 - Revision: `0x0005`
 - Device name:
 
@@ -66,11 +66,11 @@ Tilt and Auto-Calibration:
 - Tilt is duplicated across 3 bytes, 2 of which are used for auto-calibration sensors when enabled. When no sensors are enabled, all 3 of the inputs listed below are tilt.
 
 - Microphone: Pressure Δ (byte offset 15)
-  - When enabled, neutral at `0x7F`, and decreases when sound is picked up.
+    - When enabled, neutral at `0x7F`, and decreases when sound is picked up.
 - Light sensor: Pressure ○ (byte offset 16)
-  - When enabled, neutral at `0x00`, and increases when light is detected.
+    - When enabled, neutral at `0x00`, and increases when light is detected.
 - Tilt: Pressure × (byte offset 17)
-  - `0x7F` when tilted, `0x40` when not tilted.
+    - `0x7F` when tilted, `0x40` when not tilted.
 
 Pedal port:
 

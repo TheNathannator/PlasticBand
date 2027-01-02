@@ -4,7 +4,6 @@ This is a template and guide for creating HID device data documents. Text that i
 
 This template probably needs some adjustments and additional categories
 
-
 See the [USB Implementers Forum documentation on HID](https://www.usb.org/hid) for documentation on the HID protocol. Additionally, see the [Tools](../../Tools) folder for tools and resources to assist with research, along with the following external tools/resources:
 
 - [Ryochan7's HID Report Inspector](https://github.com/Ryochan7/HidReportInspector/)
@@ -13,7 +12,7 @@ See the [USB Implementers Forum documentation on HID](https://www.usb.org/hid) f
 ## Device Info
 
 - Vendor/product ID: `<Hex vendor ID>:<Hex product ID>` (no `0x` prefixes)
-  - One way vendor and product IDs may be retrieved is through Device Manager on Windows. HID APIs should also be capable of reporting this information, and they are also typically included in device instance paths.
+    - One way vendor and product IDs may be retrieved is through Device Manager on Windows. HID APIs should also be capable of reporting this information, and they are also typically included in device instance paths.
 - Revision: `<Hex binary-coded decimal revision>`
 - Device name: `<Name reported by the device>`
 - Device descriptor (if available): (link to a descriptor dump in the [Descriptor Dumps](../../.other-resources/Descriptor%20Dumps/) folder)

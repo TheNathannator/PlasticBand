@@ -5,31 +5,31 @@
 PS3:
 
 - Vendor/product ID:
-  - Drumkit: `12BA:0210`
+    - Drumkit: `12BA:0210`
 - Revision:
-  - RB1: `0x1000`
-  - RB2: `0x0200`
-  - RB3:
+    - RB1: `0x1000`
+    - RB2: `0x0200`
+    - RB3:
 - Device name:
-  - The Phase Shift device list has 2 different names listed
-  - `Harmonix Drum kit for PlayStation®3` (sic)
-  - `Harmonix Drum Kit for PlayStation(R)3`
+    - The Phase Shift device list has 2 different names listed
+    - `Harmonix Drum kit for PlayStation®3` (sic)
+    - `Harmonix Drum Kit for PlayStation(R)3`
 - PS3 flags:
-  - RB1: none (`0x00`)
-  - RB2: `supportsPressure`, `supportsLed` (`0x05`)
-  - RB3:
+    - RB1: none (`0x00`)
+    - RB2: `supportsPressure`, `supportsLed` (`0x05`)
+    - RB3:
 
 Wii:
 
 - Vendor/product ID:
-  - RB1: `1BAD:0005`
-  - RB2 and later: `1BAD:3110`
+    - RB1: `1BAD:0005`
+    - RB2 and later: `1BAD:3110`
 - Revision:
-  - RB1:
-  - RB2:
-  - RB3:
+    - RB1:
+    - RB2:
+    - RB3:
 - Device name:
-  - `Harmonix Drum Controller for Nintendo Wii` 
+    - `Harmonix Drum Controller for Nintendo Wii`
 
 MIDI Pro Adapter information may be found in [its own document](../../Other/Rock%20Band%20Adapters/MIDI%20Pro%20Adapters.md).
 
@@ -79,7 +79,6 @@ Velocities:
 | Yellow | L2 Pressure | 11          |
 | Blue   | R1 Pressure | 14          |
 | Green  | L1 Pressure | 13          |
-
 
 - The range is inverted: `0x00` for the hardest hit, and `0xFF` for the softest measurable hit. This is done for compatibility with Rock Band 1 kits, which don't report velocity.
 - If you hit both the pad and cymbal of the same colour simultaneously, the pads velocity will be in its respective velocity byte, but the cymbals velocity will be placed into the red velocity byte.

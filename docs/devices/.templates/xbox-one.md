@@ -8,9 +8,9 @@ See the [MS-GIPUSB open specification](https://learn.microsoft.com/en-us/openspe
 
 - Vendor/product ID: `<Hex vendor ID>:<Hex product ID>`
 - Interface GUIDs:
-  - (List each, marking the primary GUID and listing it first)
+    - (List each, marking the primary GUID and listing it first)
 - Class strings:
-  - (List each, marking the primary string and listing it first)
+    - (List each, marking the primary string and listing it first)
 
 Vendor ID and product ID can be retrieved from the "Hello" message (`0x02`) or from USB descriptor info. Interface GUIDs and class strings are found in the metadata message (`0x04`).
 
@@ -36,29 +36,29 @@ Length: 14 bytes
 Although the readme for these docs says that little-endian is assumed, it's recommended to specify big-endian or little-endian for values spanning across multiple bytes. Signedness should also be specified.
 
 - Bytes 0-1: 16-bit button bitmask
-  - Byte 0, bit 0 (`0x01`) - Sync button
-  - Byte 0, bit 1 (`0x02`) - Unused
-  - Byte 0, bit 2 (`0x04`) - Menu button
-  - Byte 0, bit 3 (`0x08`) - View button
-  - Byte 0, bit 4 (`0x10`) - A button
-  - Byte 0, bit 5 (`0x20`) - B button
-  - Byte 0, bit 6 (`0x40`) - X button
-  - Byte 0, bit 7 (`0x80`) - Y button
-  - Byte 1, bit 0 (`0x01`) - D-pad up
-  - Byte 1, bit 1 (`0x02`) - D-pad down
-  - Byte 1, bit 2 (`0x04`) - D-pad left
-  - Byte 1, bit 3 (`0x08`) - D-pad right
-  - Byte 1, bit 4 (`0x10`) - Left bumper
-  - Byte 1, bit 5 (`0x20`) - Right bumper
-  - Byte 1, bit 6 (`0x40`) - Left stick press
-  - Byte 1, bit 7 (`0x80`) - Right stick press
+    - Byte 0, bit 0 (`0x01`) - Sync button
+    - Byte 0, bit 1 (`0x02`) - Unused
+    - Byte 0, bit 2 (`0x04`) - Menu button
+    - Byte 0, bit 3 (`0x08`) - View button
+    - Byte 0, bit 4 (`0x10`) - A button
+    - Byte 0, bit 5 (`0x20`) - B button
+    - Byte 0, bit 6 (`0x40`) - X button
+    - Byte 0, bit 7 (`0x80`) - Y button
+    - Byte 1, bit 0 (`0x01`) - D-pad up
+    - Byte 1, bit 1 (`0x02`) - D-pad down
+    - Byte 1, bit 2 (`0x04`) - D-pad left
+    - Byte 1, bit 3 (`0x08`) - D-pad right
+    - Byte 1, bit 4 (`0x10`) - Left bumper
+    - Byte 1, bit 5 (`0x20`) - Right bumper
+    - Byte 1, bit 6 (`0x40`) - Left stick press
+    - Byte 1, bit 7 (`0x80`) - Right stick press
 - Bytes 2-3: Left trigger (little-endian, unsigned)
-  - Unpressed at 0, fully pressed at `0x03FF`.
+    - Unpressed at 0, fully pressed at `0x03FF`.
 - Bytes 4-5: Right trigger (little-endian, unsigned)
 - Bytes 6-7: Left stick X (little-endian, signed)
-  - Centered at 0, left at -32768, right at 32767.
+    - Centered at 0, left at -32768, right at 32767.
 - Bytes 8-9: Left stick Y (little-endian, signed)
-  - Centered at 0, down at -32768, up at 32767.
+    - Centered at 0, down at -32768, up at 32767.
 - Bytes 10-11: Right stick X (little-endian, signed)
 - Bytes 12-13: Right stick Y (little-endian, signed)
 
@@ -110,25 +110,25 @@ Length: Typically 9 bytes (listed max: 60 bytes)
 Bytes:
 
 - Byte 0: Unknown
-  - Typically `0x00`
+    - Typically `0x00`
 - Byte 1: Flags
-  - Bitmask of which motors to set.
-  - Bit 0 (`0x01`): Right rumble
-  - Bit 1 (`0x02`): Left rumble
-  - Bit 2 (`0x04`): Right trigger
-  - Bit 3 (`0x08`): Left trigger
+    - Bitmask of which motors to set.
+    - Bit 0 (`0x01`): Right rumble
+    - Bit 1 (`0x02`): Left rumble
+    - Bit 2 (`0x04`): Right trigger
+    - Bit 3 (`0x08`): Left trigger
 - Byte 2: Left trigger motor strength
 - Byte 3: Right trigger motor strength
 - Byte 4: Left rumble motor strength
 - Byte 5: Right rumble motor strength
 - Byte 6: Rumble duration
-  - Unsure of the exact unit for this value.
-  - Typically `0xFF` for instantaneous rumble effects.
+    - Unsure of the exact unit for this value.
+    - Typically `0xFF` for instantaneous rumble effects.
 - Byte 7: Activation delay
-  - Unsure of the exact unit for this value.
-  - Typically `0x00` for instantaneous rumble effects.
+    - Unsure of the exact unit for this value.
+    - Typically `0x00` for instantaneous rumble effects.
 - Byte 8: Number of times to repeat
-  - Typically `0xEB` for instantaneous rumble effects.
+    - Typically `0xEB` for instantaneous rumble effects.
 
 ```cpp
 enum GipGamepadMotorFlags
